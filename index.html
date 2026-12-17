@@ -340,6 +340,39 @@
     font-weight: 700;
   }
 
+  /* Instagram */
+  .ig-cta-sm {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: linear-gradient(45deg, #F58529 0%, #DD2A7B 45%, #8134AF 75%, #515BD4 100%);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 9px 14px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .ig-cta-sm:hover { filter: brightness(1.06); }
+  .ig-cta-sm svg { width: 15px; height: 15px; flex-shrink: 0; }
+  @media (max-width: 680px) {
+    .ig-cta-sm span { display: none; }
+    .ig-cta-sm { padding: 9px 10px; }
+  }
+  .btn-ig {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: linear-gradient(45deg, #F58529 0%, #DD2A7B 45%, #8134AF 75%, #515BD4 100%);
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 9px;
+    font-size: 13.5px;
+    font-weight: 700;
+  }
+  .btn-ig:hover { filter: brightness(1.06); }
+  .btn-ig svg { width: 15px; height: 15px; flex-shrink: 0; }
+
   footer {
     background: var(--dark-band);
     color: #9CA3AF;
@@ -347,6 +380,23 @@
     font-size: 13px;
   }
   footer strong { color: #fff; }
+  .footer-sns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .footer-sns a {
+    display: inline-block;
+    border: 1px solid rgba(255,255,255,0.16);
+    color: #E5E7EB;
+    padding: 7px 12px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 600;
+  }
+  .footer-sns a:hover { border-color: rgba(255,255,255,0.4); color: #fff; }
+  .footer-sns a.ig { border-color: rgba(221,42,123,0.55); color: #FF8AB6; }
 </style>
 </head>
 <body>
@@ -362,7 +412,12 @@
       <a href="#brands">취급 브랜드</a>
       <a href="#visit">매장 안내·오시는 길</a>
     </nav>
-    <a class="store-cta-sm" href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener">네이버 스마트스토어 →</a>
+    <div style="display:flex; align-items:center; gap:8px;">
+      <a class="ig-cta-sm" href="https://www.instagram.com/bikeandmore_official/" target="_blank" rel="noopener" aria-label="인스타그램 @bikeandmore_official">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg><span>인스타그램</span>
+      </a>
+      <a class="store-cta-sm" href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener">네이버 스마트스토어 →</a>
+    </div>
   </div>
 </header>
 
@@ -385,6 +440,7 @@
         <div><span>정기휴무</span><span>매월 3째주 월요일</span></div>
         <div><span>전화</span><span>031-667-4130 / 010-3775-2849</span></div>
         <div><span>온라인몰</span><span>smartstore.naver.com/bikeshop1</span></div>
+        <div><span>인스타그램</span><span>@bikeandmore_official</span></div>
       </div>
     </div>
   </div>
@@ -529,6 +585,9 @@
         <div class="map-btns">
           <a class="btn-sub" href="https://place.map.kakao.com/662991327" target="_blank" rel="noopener">카카오맵 보기</a>
           <a class="btn-sub" href="https://blog.naver.com/ssance11" target="_blank" rel="noopener">네이버 블로그 보기</a>
+          <a class="btn-ig" href="https://www.instagram.com/bikeandmore_official/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>인스타그램 보기
+          </a>
         </div>
       </div>
       <div class="info-card">
@@ -551,6 +610,12 @@
   <div class="wrap">
     <div><strong>바이크앤모어 (BIKE &amp; MORE)</strong> · 경기도 평택시 정암로 51, 1층 · 031-667-4130</div>
     <div style="margin-top:6px;">온라인 구매 및 결제는 네이버 스마트스토어(smartstore.naver.com/bikeshop1)를 통해 안전하게 진행됩니다.</div>
+    <div class="footer-sns">
+      <a href="https://www.instagram.com/bikeandmore_official/" class="ig" target="_blank" rel="noopener">인스타그램 @bikeandmore_official</a>
+      <a href="https://blog.naver.com/ssance11" target="_blank" rel="noopener">네이버 블로그</a>
+      <a href="https://place.map.kakao.com/662991327" target="_blank" rel="noopener">카카오맵</a>
+      <a href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener">네이버 스마트스토어</a>
+    </div>
   </div>
 </footer>
 
