@@ -448,6 +448,7 @@
     background: var(--surface);
     border-radius: 20px;
     overflow: hidden;
+    outline: none;
     box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
     animation: relocIn 0.22s ease-out;
   }
@@ -871,7 +872,7 @@
 </footer>
 
 <div class="reloc-backdrop" id="relocModal" role="dialog" aria-modal="true" aria-labelledby="relocTitle" hidden>
-  <div class="reloc-modal" role="document">
+  <div class="reloc-modal" role="document" tabindex="-1">
     <div class="reloc-head">
       <span class="reloc-kicker">STORE RELOCATION NOTICE</span>
       <button type="button" class="reloc-x" data-reloc-close aria-label="팝업 닫기">×</button>
@@ -927,7 +928,7 @@
     lastFocus = document.activeElement;
     backdrop.hidden = false;
     document.body.style.overflow = 'hidden';
-    var closeBtn = backdrop.querySelector('[data-reloc-close]');
+    var closeBtn = backdrop.querySelector('.reloc-modal');
     if (closeBtn) closeBtn.focus({ preventScroll: true });
   }
   function closeModal() {
@@ -960,7 +961,8 @@
       if (!focusable.length) return;
       var first = focusable[0];
       var last = focusable[focusable.length - 1];
-      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      if (!modal.contains(document.activeElement)) { e.preventDefault(); (e.shiftKey ? last : first).focus(); }
+      else if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     }
   });
