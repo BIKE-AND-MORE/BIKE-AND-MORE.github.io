@@ -82,6 +82,24 @@
     white-space: nowrap;
   }
   .store-cta-sm:hover { background: var(--naver-dark); }
+  .band-cta-sm {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: #fff;
+    color: #007A2B;
+    border: 1.5px solid #00C73C;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 7.5px 13px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .band-cta-sm:hover { background: #EAFBF0; }
+  .band-cta-sm svg { width: 15px; height: 15px; flex-shrink: 0; }
+  @media (max-width: 999px) {
+    .band-cta-sm { display: none; }
+  }
   @media (max-width: 680px) {
     .nav-links { display: none; }
   }
@@ -193,6 +211,7 @@
   }
   .hero-facts div:last-child { border-bottom: none; padding-bottom: 0; }
   .hero-facts span:first-child { color: #9CA3AF; flex-shrink: 0; }
+  .hero-facts a { color: #FF8A65; font-weight: 700; }
 
   /* Sections */
   section { padding: 56px 0; }
@@ -401,6 +420,19 @@
   }
   .btn-ig:hover { filter: brightness(1.06); }
   .btn-ig svg { width: 15px; height: 15px; flex-shrink: 0; }
+  .btn-band {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: #00C73C;
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 9px;
+    font-size: 13.5px;
+    font-weight: 700;
+  }
+  .btn-band:hover { filter: brightness(0.95); }
+  .btn-band svg { width: 15px; height: 15px; flex-shrink: 0; }
 
   footer {
     background: var(--dark-band);
@@ -426,6 +458,7 @@
   }
   .footer-sns a:hover { border-color: rgba(255,255,255,0.4); color: #fff; }
   .footer-sns a.ig { border-color: rgba(221,42,123,0.55); color: #FF8AB6; }
+  .footer-sns a.band { border-color: rgba(0,199,60,0.55); color: #6EE7A8; }
 
   /* Relocation notice modal */
   .reloc-backdrop {
@@ -635,6 +668,9 @@
       <a class="ig-cta-sm" href="https://www.instagram.com/bikeandmore_official/" target="_blank" rel="noopener" aria-label="인스타그램 @bikeandmore_official">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg><span>인스타그램</span>
       </a>
+      <a class="band-cta-sm" href="https://band.us/@bikeandmore" target="_blank" rel="noopener" aria-label="네이버 밴드 @bikeandmore" title="네이버 밴드 @bikeandmore">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 19.5c0-3.2 2.9-5.5 6.5-5.5s6.5 2.3 6.5 5.5"/><circle cx="17.5" cy="9" r="2.4"/><path d="M16 14.3c3 .2 5.5 2.1 5.5 5.2"/></svg><span>네이버 밴드</span>
+      </a>
       <a class="store-cta-sm" href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener">네이버 스마트스토어 →</a>
     </div>
   </div>
@@ -661,6 +697,7 @@
         <div><span>전화</span><span>031-667-4130 / 010-3775-2849</span></div>
         <div><span>온라인몰</span><span>smartstore.naver.com/bikeshop1</span></div>
         <div><span>인스타그램</span><span>@bikeandmore_official</span></div>
+        <div><span>네이버 밴드</span><a href="https://band.us/@bikeandmore" target="_blank" rel="noopener">@bikeandmore →</a></div>
       </div>
     </div>
   </div>
@@ -940,6 +977,9 @@
           <a class="btn-ig" href="https://www.instagram.com/bikeandmore_official/" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>인스타그램 보기
           </a>
+          <a class="btn-band" href="https://band.us/@bikeandmore" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 19.5c0-3.2 2.9-5.5 6.5-5.5s6.5 2.3 6.5 5.5"/><circle cx="17.5" cy="9" r="2.4"/><path d="M16 14.3c3 .2 5.5 2.1 5.5 5.2"/></svg>네이버 밴드 보기
+          </a>
         </div>
       </div>
       <div class="info-card">
@@ -964,6 +1004,7 @@
     <div style="margin-top:6px;">온라인 구매 및 결제는 네이버 스마트스토어(smartstore.naver.com/bikeshop1)를 통해 안전하게 진행됩니다.</div>
     <div class="footer-sns">
       <a href="https://www.instagram.com/bikeandmore_official/" class="ig" target="_blank" rel="noopener">인스타그램 @bikeandmore_official</a>
+      <a href="https://band.us/@bikeandmore" class="band" target="_blank" rel="noopener">네이버 밴드</a>
       <a href="https://blog.naver.com/ssance11" target="_blank" rel="noopener">네이버 블로그</a>
       <a href="https://place.map.kakao.com/662991327" target="_blank" rel="noopener">카카오맵</a>
       <a href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener">네이버 스마트스토어</a>
