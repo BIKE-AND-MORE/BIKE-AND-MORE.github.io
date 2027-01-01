@@ -100,6 +100,24 @@
   @media (max-width: 999px) {
     .band-cta-sm { display: none; }
   }
+  .tistory-cta-sm {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: #fff;
+    color: #C0400F;
+    border: 1.5px solid #EB531F;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 7.5px 13px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .tistory-cta-sm:hover { background: #FFF1EA; }
+  .tistory-cta-sm svg { width: 15px; height: 15px; flex-shrink: 0; }
+  @media (max-width: 1099px) {
+    .tistory-cta-sm { display: none; }
+  }
   @media (max-width: 680px) {
     .nav-links { display: none; }
   }
@@ -459,6 +477,19 @@
   }
   .btn-band:hover { filter: brightness(0.95); }
   .btn-band svg { width: 15px; height: 15px; flex-shrink: 0; }
+  .btn-tistory {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: #EB531F;
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 9px;
+    font-size: 13.5px;
+    font-weight: 700;
+  }
+  .btn-tistory:hover { filter: brightness(0.95); }
+  .btn-tistory svg { width: 15px; height: 15px; flex-shrink: 0; }
 
   footer {
     background: var(--dark-band);
@@ -485,6 +516,7 @@
   .footer-sns a:hover { border-color: rgba(255,255,255,0.4); color: #fff; }
   .footer-sns a.ig { border-color: rgba(221,42,123,0.55); color: #FF8AB6; }
   .footer-sns a.band { border-color: rgba(0,199,60,0.55); color: #6EE7A8; }
+  .footer-sns a.tistory { border-color: rgba(235,83,31,0.6); color: #FFB08F; }
 
   /* Relocation notice modal */
   .reloc-backdrop {
@@ -697,6 +729,9 @@
       <a class="band-cta-sm" href="https://band.us/@bikeandmore" target="_blank" rel="noopener" aria-label="네이버 밴드 @bikeandmore" title="네이버 밴드 @bikeandmore">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 19.5c0-3.2 2.9-5.5 6.5-5.5s6.5 2.3 6.5 5.5"/><circle cx="17.5" cy="9" r="2.4"/><path d="M16 14.3c3 .2 5.5 2.1 5.5 5.2"/></svg><span>네이버 밴드</span>
       </a>
+      <a class="tistory-cta-sm" href="https://bikeandmore.tistory.com/" target="_blank" rel="noopener noreferrer" aria-label="티스토리 블로그 bikeandmore.tistory.com" title="티스토리 블로그 bikeandmore.tistory.com">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 5.5h16v3.4h-6.1V20h-3.8V8.9H4z"/></svg><span>티스토리</span>
+      </a>
       <a class="store-cta-sm" href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener">네이버 스마트스토어 →</a>
     </div>
   </div>
@@ -724,6 +759,7 @@
         <div><span>온라인몰</span><span>smartstore.naver.com/bikeshop1</span></div>
         <div><span>인스타그램</span><span>@bikeandmore_official</span></div>
         <div><span>네이버 밴드</span><a href="https://band.us/@bikeandmore" target="_blank" rel="noopener">@bikeandmore →</a></div>
+        <div><span>티스토리</span><a href="https://bikeandmore.tistory.com/" target="_blank" rel="noopener noreferrer">bikeandmore.tistory.com →</a></div>
       </div>
     </div>
   </div>
@@ -1010,6 +1046,9 @@
           <a class="btn-band" href="https://band.us/@bikeandmore" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 19.5c0-3.2 2.9-5.5 6.5-5.5s6.5 2.3 6.5 5.5"/><circle cx="17.5" cy="9" r="2.4"/><path d="M16 14.3c3 .2 5.5 2.1 5.5 5.2"/></svg>네이버 밴드 보기
           </a>
+          <a class="btn-tistory" href="https://bikeandmore.tistory.com/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 5.5h16v3.4h-6.1V20h-3.8V8.9H4z"/></svg>티스토리 블로그 보기
+          </a>
         </div>
       </div>
       <div class="info-card">
@@ -1035,6 +1074,7 @@
     <div class="footer-sns">
       <a href="https://www.instagram.com/bikeandmore_official/" class="ig" target="_blank" rel="noopener">인스타그램 @bikeandmore_official</a>
       <a href="https://band.us/@bikeandmore" class="band" target="_blank" rel="noopener">네이버 밴드</a>
+      <a href="https://bikeandmore.tistory.com/" class="tistory" target="_blank" rel="noopener noreferrer">티스토리 블로그</a>
       <a href="https://blog.naver.com/ssance11" target="_blank" rel="noopener">네이버 블로그</a>
       <a href="https://place.map.kakao.com/662991327" target="_blank" rel="noopener">카카오맵</a>
       <a href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener">네이버 스마트스토어</a>
