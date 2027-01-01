@@ -6,1179 +6,1785 @@
 <meta name="naver-site-verification" content="fb844db94ab17d04f3d609c11d20e3198d0c1393" />
 <title>바이크앤모어 (BIKE & MORE) | 평택 트렉·엠플로우·전기자전거 공식 스토어</title>
 <meta name="description" content="경기도 평택시 정암로 51 바이크앤모어. 트렉(TREK), 엠플로우(AMFLOW) e-MTB, 타이탄, 이지베이션 자토바이, 로드·생활자전거 판매 및 정비·피팅 전문.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바이크앤모어 (BIKE &amp; MORE)">
+<meta property="og:title" content="바이크앤모어 (BIKE &amp; MORE) | 평택 트렉·엠플로우·전기자전거 공식 스토어">
+<meta property="og:description" content="경기도 평택시 정암로 51 바이크앤모어. 트렉(TREK), 엠플로우(AMFLOW) e-MTB, 타이탄, 이지베이션 자토바이, 로드·생활자전거 판매 및 정비·피팅 전문.">
+<meta property="og:url" content="https://bike-and-more.github.io/">
+<meta property="og:image" content="https://bike-and-more.github.io/img/store.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   :root {
-    --bg: #F6F5F0;
-    --surface: #FFFFFF;
-    --surface-2: #ECE9E0;
-    --ink: #15181C;
-    --muted: #5F6670;
-    --line: #E1DDD2;
-    --accent: #D94E28;
-    --accent-dark: #B53B1A;
-    --naver: #03C75A;
-    --naver-dark: #02A94C;
-    --dark-band: #171A1F;
+    --bg: #FFFFFF;
+    --bg-soft: #F5F5F2;
+    --img-bg: #F1F0EC;
+    --ink: #111214;
+    --ink-2: #2B2D31;
+    --muted: #6A6D73;
+    --line: #E6E4DE;
+    --line-strong: #CFCDC6;
+    --accent: #E2372A;
+    --accent-dark: #B92A1F;
+    --radius: 4px;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; scroll-padding-top: 124px; }
   body {
     margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    font-family: "Pretendard", "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
     background: var(--bg);
     color: var(--ink);
     line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
   }
+  [hidden] { display: none !important; }
+  img { max-width: 100%; }
   a { color: inherit; text-decoration: none; }
-  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+  button { font: inherit; color: inherit; }
+  .wrap { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+  .eyebrow {
+    display: inline-block;
+    margin: 0;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .skip-link {
+    position: absolute; left: -9999px; top: 8px; z-index: 200;
+    background: var(--ink); color: #fff; padding: 10px 14px; border-radius: 3px; font-size: 13px;
+  }
+  .skip-link:focus { left: 12px; }
 
-  /* Header */
-  header {
+  /* ============ Header ============ */
+  .site-header {
     position: sticky;
     top: 0;
-    z-index: 40;
-    background: rgba(246, 245, 240, 0.92);
-    backdrop-filter: blur(10px);
+    z-index: 80;
+    background: rgba(255, 255, 255, 0.97);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--line);
   }
-  .nav-inner {
+  .topbar {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    height: 64px;
-    gap: 16px;
+    gap: 18px;
+    height: 68px;
   }
-  .logo {
-    display: flex;
-    flex-direction: column;
-    line-height: 1.1;
-  }
-  .logo-en {
-    font-size: 11px;
-    letter-spacing: 0.14em;
-    font-weight: 800;
-    color: var(--accent);
-  }
-  .logo-ko {
+  .brand { display: flex; flex-direction: column; line-height: 1.05; flex-shrink: 0; }
+  .brand-en {
     font-size: 20px;
     font-weight: 800;
-    letter-spacing: -0.02em;
+    letter-spacing: 0.16em;
+    white-space: nowrap;
   }
-  .nav-links {
-    display: flex;
-    gap: 20px;
-    font-size: 14px;
+  .brand-ko {
+    margin-top: 4px;
+    font-size: 11px;
     font-weight: 600;
+    letter-spacing: 0.2em;
     color: var(--muted);
-  }
-  .nav-links a:hover { color: var(--ink); }
-  .store-cta-sm {
-    background: var(--naver);
-    color: #fff;
-    font-size: 13px;
-    font-weight: 700;
-    padding: 9px 14px;
-    border-radius: 999px;
     white-space: nowrap;
   }
-  .store-cta-sm:hover { background: var(--naver-dark); }
-  .band-cta-sm {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    background: #fff;
-    color: #007A2B;
-    border: 1.5px solid #00C73C;
-    font-size: 13px;
-    font-weight: 700;
-    padding: 7.5px 13px;
-    border-radius: 999px;
-    white-space: nowrap;
-  }
-  .band-cta-sm:hover { background: #EAFBF0; }
-  .band-cta-sm svg { width: 15px; height: 15px; flex-shrink: 0; }
-  @media (max-width: 999px) {
-    .band-cta-sm { display: none; }
-  }
-  .tistory-cta-sm {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    background: #fff;
-    color: #C0400F;
-    border: 1.5px solid #EB531F;
-    font-size: 13px;
-    font-weight: 700;
-    padding: 7.5px 13px;
-    border-radius: 999px;
-    white-space: nowrap;
-  }
-  .tistory-cta-sm:hover { background: #FFF1EA; }
-  .tistory-cta-sm svg { width: 15px; height: 15px; flex-shrink: 0; }
-  @media (max-width: 1099px) {
-    .tistory-cta-sm { display: none; }
-  }
-  @media (max-width: 680px) {
-    .nav-links { display: none; }
-  }
-
-  /* Hero */
-  .hero {
-    background: var(--dark-band);
-    color: #F7F7F5;
-    padding: 64px 0 56px;
-  }
-  .hero-grid {
-    display: grid;
-    grid-template-columns: 1.15fr 0.85fr;
-    gap: 32px;
-    align-items: center;
-  }
-  @media (max-width: 820px) {
-    .hero-grid { grid-template-columns: 1fr; }
-    .hero { padding: 44px 0 40px; }
-  }
-  .hero-kicker {
-    display: inline-block;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    color: #FF8A65;
-    background: rgba(217, 78, 40, 0.18);
-    padding: 5px 11px;
-    border-radius: 999px;
-    margin-bottom: 14px;
-  }
-  .hero h1 {
-    margin: 0 0 14px;
-    font-size: clamp(28px, 4.2vw, 44px);
-    line-height: 1.2;
-    letter-spacing: -0.02em;
-  }
-  .hero p {
-    margin: 0 0 24px;
-    color: #C7CCD4;
-    font-size: 16px;
-    max-width: 560px;
-  }
-  .hero-actions {
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-  }
-  .btn-naver {
-    background: var(--naver);
-    color: #fff;
-    padding: 13px 22px;
-    border-radius: 11px;
-    font-weight: 700;
-    font-size: 15px;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-  }
-  .btn-naver:hover { background: var(--naver-dark); }
-  .btn-outline {
-    border: 1.5px solid rgba(255,255,255,0.28);
-    color: #fff;
-    padding: 12px 20px;
-    border-radius: 11px;
-    font-weight: 600;
-    font-size: 15px;
-  }
-  .btn-kakao {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    background: #FEE500;
-    color: #191919;
-    padding: 10px 14px;
-    border-radius: 9px;
-    font-size: 13.5px;
-    font-weight: 700;
-  }
-  .btn-kakao:hover { filter: brightness(0.96); }
-  .btn-kakao.btn-hero {
-    padding: 12px 20px;
-    border-radius: 11px;
-    font-size: 15px;
-  }
-  .hero-card {
-    background: rgba(255,255,255,0.06);
-    border: 1px solid rgba(255,255,255,0.12);
-    border-radius: 16px;
-    padding: 22px;
-  }
-  .hero-card h3 {
-    margin: 0 0 12px;
-    font-size: 15px;
-    color: #FF8A65;
-  }
-  .hero-facts {
-    display: grid;
-    gap: 10px;
-    font-size: 14px;
-    color: #E5E7EB;
-  }
-  .hero-facts div {
-    display: flex;
-    justify-content: space-between;
-    gap: 12px;
-    border-bottom: 1px solid rgba(255,255,255,0.08);
-    padding-bottom: 8px;
-  }
-  .hero-facts div:last-child { border-bottom: none; padding-bottom: 0; }
-  .hero-facts span:first-child { color: #9CA3AF; flex-shrink: 0; }
-  .hero-facts a { color: #FF8A65; font-weight: 700; }
-
-  /* Sections */
-  section { padding: 56px 0; }
-  .sec-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    gap: 16px;
-    margin-bottom: 24px;
-    flex-wrap: wrap;
-  }
-  .sec-kicker {
-    font-size: 12px;
-    font-weight: 800;
-    color: var(--accent);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-  }
-  .sec-title {
-    margin: 4px 0 0;
-    font-size: clamp(22px, 3vw, 30px);
-    letter-spacing: -0.02em;
-  }
-  .sec-link {
-    font-size: 14px;
-    font-weight: 700;
-    color: var(--naver-dark);
-  }
-
-  /* Products */
-  .product-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-    gap: 18px;
-  }
-  .p-card {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 16px;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    transition: transform 0.15s, box-shadow 0.15s;
-  }
-  .p-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 10px 24px rgba(21, 24, 28, 0.08);
-  }
-  .p-thumb {
-    aspect-ratio: 1 / 1;
-    background: #F9F9F9;
-    overflow: hidden;
-  }
-  .p-thumb img {
+  .header-search { position: relative; flex: 1 1 200px; max-width: 300px; margin-left: auto; }
+  .header-search input {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-  }
-  .p-body {
-    padding: 16px;
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-    gap: 8px;
-  }
-  .p-tag {
-    display: inline-block;
-    align-self: flex-start;
-    font-size: 11.5px;
-    font-weight: 700;
-    color: var(--accent);
-    background: rgba(217, 78, 40, 0.1);
-    padding: 3px 8px;
-    border-radius: 6px;
-  }
-  .p-title {
-    margin: 0;
-    font-size: 15.5px;
-    font-weight: 700;
-    line-height: 1.4;
-  }
-  .p-price-row {
-    margin-top: auto;
-    padding-top: 6px;
-  }
-  .p-orig {
-    font-size: 12.5px;
-    color: var(--muted);
-    text-decoration: line-through;
-    margin-right: 6px;
-  }
-  .p-price {
-    font-size: 18px;
-    font-weight: 800;
-    color: var(--ink);
-  }
-  .p-ship {
-    font-size: 12px;
-    color: var(--muted);
-  }
-  .p-buy {
-    margin-top: 10px;
-    display: block;
-    text-align: center;
-    background: var(--naver);
-    color: #fff;
-    padding: 11px;
-    border-radius: 10px;
+    min-width: 0;
+    border: 0;
+    border-bottom: 1.5px solid var(--ink);
+    border-radius: 0;
+    background: transparent;
+    padding: 8px 30px 8px 4px;
     font-size: 14px;
-    font-weight: 700;
+    font-family: inherit;
+    outline: none;
   }
-  .p-buy:hover { background: var(--naver-dark); }
-  .p-inq {
-    display: block;
-    text-align: center;
-    border: 1.5px solid var(--line);
-    color: var(--ink);
-    padding: 9px;
-    border-radius: 10px;
-    font-size: 13.5px;
-    font-weight: 700;
+  .header-search input::placeholder { color: #9A9DA2; }
+  .header-search input:focus { border-bottom-color: var(--accent); }
+  .header-search svg {
+    position: absolute; right: 5px; top: 50%; transform: translateY(-50%);
+    width: 16px; height: 16px; color: var(--ink); pointer-events: none;
   }
-  .p-inq:hover { border-color: var(--accent); color: var(--accent-dark); }
-  /* 판매완료 상품 */
-  .p-card.is-sold:hover { transform: none; box-shadow: none; }
-  .p-card.is-sold .p-thumb { position: relative; }
-  .p-card.is-sold .p-thumb img { filter: grayscale(0.6); opacity: 0.78; }
-  .p-sold-badge {
-    position: absolute;
-    top: 12px;
-    left: 12px;
-    background: #15181C;
+  .quick-links {
+    display: flex; align-items: center; gap: 15px;
+    font-size: 13px; font-weight: 600; white-space: nowrap; flex-shrink: 0;
+  }
+  .quick-links a { padding: 4px 0; border-bottom: 1px solid transparent; }
+  .quick-links a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+  .menu-btn {
+    display: none;
+    flex: 0 0 42px; width: 42px; height: 42px;
+    align-items: center; justify-content: center;
+    border: 1px solid var(--line-strong); border-radius: var(--radius);
+    background: #fff; cursor: pointer; padding: 0;
+  }
+  .menu-btn svg { width: 20px; height: 20px; }
+  .cat-nav { border-top: 1px solid var(--line); }
+  .cat-nav-inner {
+    display: flex; align-items: stretch; gap: 26px;
+    height: 46px; overflow-x: auto; scrollbar-width: none; -ms-overflow-style: none;
+  }
+  .cat-nav-inner::-webkit-scrollbar { display: none; }
+  .cat-btn {
+    position: relative;
+    display: inline-flex; align-items: center;
+    flex: 0 0 auto;
+    background: none; border: 0; padding: 0 1px;
+    font-size: 14px; font-weight: 600; color: var(--muted);
+    white-space: nowrap; cursor: pointer;
+  }
+  .cat-btn::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: transparent;
+  }
+  .cat-btn:hover { color: var(--ink); }
+  .cat-btn.is-active { color: var(--ink); font-weight: 800; }
+  .cat-btn.is-active::after { background: var(--ink); }
+  .mobile-menu {
+    display: none;
+    position: absolute; left: 0; right: 0; top: 100%;
+    background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    box-shadow: 0 22px 34px rgba(17, 18, 20, 0.12);
+    padding: 18px 20px 22px;
+    max-height: calc(100vh - 70px); overflow-y: auto;
+  }
+  .mobile-menu.is-open { display: block; }
+  .mm-title {
+    margin: 0 0 10px; font-size: 11px; font-weight: 800; letter-spacing: 0.14em;
+    color: var(--muted); text-transform: uppercase;
+  }
+  .mm-links { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 18px; }
+  .mm-links a {
+    display: flex; align-items: center; justify-content: space-between; gap: 6px;
+    border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 10px 12px; font-size: 13.5px; font-weight: 700;
+  }
+  .mm-links a span.arrow { color: #A9ABB0; font-weight: 600; }
+  .mm-info { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13px; color: var(--muted); display: grid; gap: 5px; }
+  .mm-info a.phone { color: var(--ink); font-weight: 800; font-size: 15px; }
+
+  @media (max-width: 1080px) {
+    .quick-links { display: none; }
+    .menu-btn { display: inline-flex; }
+    .header-search { max-width: 340px; }
+  }
+  @media (max-width: 640px) {
+    .wrap { padding: 0 16px; }
+    html { scroll-padding-top: 112px; }
+    .topbar { height: 58px; gap: 10px; }
+    .brand-en { font-size: 15.5px; letter-spacing: 0.11em; }
+    .brand-ko { font-size: 9.5px; letter-spacing: 0.14em; margin-top: 3px; }
+    .header-search { max-width: none; flex: 1 1 auto; min-width: 0; }
+    .header-search input { font-size: 12.5px; padding: 7px 24px 7px 2px; }
+    .header-search svg { width: 14px; height: 14px; right: 2px; }
+    .menu-btn { flex-basis: 38px; width: 38px; height: 38px; }
+    .cat-nav-inner { gap: 19px; height: 42px; }
+    .cat-btn { font-size: 13px; }
+    .mm-links { grid-template-columns: 1fr; }
+  }
+
+  /* ============ Hero ============ */
+  .hero {
+    position: relative;
+    height: clamp(430px, 52vw, 640px);
+    background: #0C0D0F;
     color: #fff;
-    font-size: 13.5px;
-    font-weight: 800;
-    letter-spacing: 0.02em;
-    padding: 6px 12px;
-    border-radius: 8px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+    overflow: hidden;
   }
-  .p-tags { display: flex; flex-wrap: wrap; gap: 6px; }
-  .p-tag-sold { background: #15181C; color: #fff; }
-  .p-card.is-sold .p-price { color: var(--muted); }
-  .p-buy-sold, .p-buy-sold:hover {
-    background: #E3E0D6;
-    color: #5F6670;
-    cursor: default;
+  .hero-slide {
+    position: absolute; inset: 0;
+    opacity: 0; visibility: hidden; pointer-events: none;
+    transition: opacity 0.7s ease, visibility 0.7s ease;
+  }
+  .hero-slide.is-active { opacity: 1; visibility: visible; pointer-events: auto; z-index: 1; }
+  .hero-slide > img {
+    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;
+  }
+  .hero-slide::after {
+    content: ""; position: absolute; inset: 0;
+    background:
+      linear-gradient(90deg, rgba(8, 9, 11, 0.84) 0%, rgba(8, 9, 11, 0.54) 42%, rgba(8, 9, 11, 0.08) 100%),
+      linear-gradient(0deg, rgba(8, 9, 11, 0.68) 0%, rgba(8, 9, 11, 0) 48%);
+  }
+  #slide-1::after {
+    background:
+      linear-gradient(90deg, rgba(8, 9, 11, 0.88) 0%, rgba(8, 9, 11, 0.55) 45%, rgba(8, 9, 11, 0.12) 100%),
+      linear-gradient(0deg, rgba(8, 9, 11, 0.62) 0%, rgba(8, 9, 11, 0) 50%);
+  }
+  .hero-copy {
+    position: absolute; left: 0; right: 0; bottom: 96px; z-index: 2;
+  }
+  .hero-copy-inner { max-width: 660px; }
+  .hero-eyebrow {
+    margin: 0 0 12px;
+    font-size: 12px; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.78);
+  }
+  .hero-title {
+    margin: 0 0 12px;
+    font-size: clamp(30px, 4.6vw, 56px);
+    line-height: 1.12;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    text-shadow: 0 2px 22px rgba(0, 0, 0, 0.35);
+  }
+  .hero-sub {
+    margin: 0 0 16px;
+    font-size: clamp(14px, 1.3vw, 17px);
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.9);
+  }
+  .hero-price {
+    margin: 0 0 20px;
+    font-size: clamp(22px, 2.5vw, 32px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+  .hero-price small {
+    display: inline-block;
+    margin-left: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0;
+    color: rgba(255, 255, 255, 0.84);
+    vertical-align: middle;
+  }
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn-hero-primary {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    min-height: 46px; padding: 12px 22px;
+    background: #fff; color: var(--ink);
+    border-radius: 2px; font-size: 14px; font-weight: 800;
+  }
+  .btn-hero-primary:hover { background: #EDEDE9; }
+  .btn-hero-ghost {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    min-height: 46px; padding: 11px 20px;
+    border: 1.5px solid rgba(255, 255, 255, 0.6);
+    color: #fff; border-radius: 2px; font-size: 14px; font-weight: 700;
+  }
+  .btn-hero-ghost:hover { background: rgba(255, 255, 255, 0.14); }
+  .hero-controls {
+    position: absolute; left: 0; right: 0; bottom: 26px; z-index: 6;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
     pointer-events: none;
   }
+  .hero-controls > * { pointer-events: auto; }
+  .hero-dots { display: flex; align-items: center; gap: 6px; }
+  .hero-dot {
+    width: 34px; height: 3px; padding: 0; border: 0;
+    background: rgba(255, 255, 255, 0.36); cursor: pointer;
+  }
+  .hero-dot.is-active { background: #fff; }
+  .hero-btns { display: flex; align-items: center; gap: 8px; }
+  .hero-ctrl {
+    width: 40px; height: 40px; padding: 0;
+    display: inline-flex; align-items: center; justify-content: center;
+    border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.5);
+    background: rgba(0, 0, 0, 0.2); color: #fff;
+    font-size: 17px; line-height: 1; cursor: pointer;
+  }
+  .hero-ctrl:hover { background: rgba(255, 255, 255, 0.2); }
+  .hero-ctrl.hero-pause { font-size: 11px; letter-spacing: 0.05em; }
+  @media (max-width: 640px) {
+    .hero { height: 500px; }
+    .hero-copy { bottom: 84px; }
+    .hero-slide > img { object-position: 62% center; }
+    .hero-title { font-size: 30px; }
+    .hero-price small { display: block; margin: 6px 0 0; }
+    .hero-controls { bottom: 16px; }
+    .hero-dot { width: 22px; }
+    .hero-ctrl { width: 36px; height: 36px; }
+    .btn-hero-primary, .btn-hero-ghost { min-height: 42px; padding: 10px 15px; font-size: 13px; }
+  }
 
-  /* Brands & Story */
-  .brand-band {
-    background: var(--surface);
+  /* ============ Statement & Brand quick filter ============ */
+  .statement { padding: 84px 0 60px; background: #fff; }
+  .statement-title {
+    margin: 16px 0 18px;
+    font-size: clamp(25px, 3.3vw, 42px);
+    line-height: 1.34;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    max-width: 1000px;
+  }
+  .statement-lead {
+    margin: 0 0 36px;
+    max-width: 780px;
+    font-size: 15.5px;
+    line-height: 1.75;
+    color: var(--muted);
+  }
+  .brand-quick { border-top: 1px solid var(--ink); padding-top: 22px; display: grid; gap: 13px; }
+  .brand-group { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 9px; }
+  .brand-group-label {
+    flex: 0 0 74px; font-size: 11px; font-weight: 800; letter-spacing: 0.12em;
+    color: var(--muted); text-transform: uppercase;
+  }
+  .brand-chip {
+    display: inline-flex; align-items: center; gap: 5px;
+    background: #fff; border: 1px solid var(--line-strong); border-radius: 999px;
+    padding: 8px 14px; font-size: 13.5px; font-weight: 700; line-height: 1;
+    cursor: pointer; transition: border-color 0.15s, background 0.15s, color 0.15s;
+  }
+  .brand-chip:hover { border-color: var(--ink); }
+  .brand-chip.is-active { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .brand-chip .handle {
+    font-size: 9.5px; font-weight: 700; color: #8B8E94;
+    border: 1px solid #D5D4CE; border-radius: 3px; padding: 2px 4px; line-height: 1;
+  }
+  .brand-chip.is-active .handle { color: #fff; border-color: rgba(255, 255, 255, 0.45); }
+  .brand-note { margin: 6px 0 0; font-size: 12px; color: #8B8E94; line-height: 1.6; }
+  @media (max-width: 640px) {
+    .statement { padding: 54px 0 42px; }
+    .brand-group-label { flex-basis: 100%; }
+  }
+
+  /* ============ Products ============ */
+  .products {
+    background: var(--bg-soft);
     border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
+    padding: 64px 0 78px;
   }
-  .brand-chips {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-    gap: 12px;
-    margin-top: 20px;
+  .sec-head {
+    display: flex; align-items: flex-end; justify-content: space-between;
+    gap: 14px 20px; flex-wrap: wrap; margin-bottom: 24px;
   }
-  .brand-box {
-    background: var(--bg);
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    padding: 16px;
+  .sec-title {
+    margin: 8px 0 0;
+    font-size: clamp(26px, 3.1vw, 38px);
+    line-height: 1.16; font-weight: 800; letter-spacing: -0.025em;
   }
-  .brand-box strong { display: block; font-size: 16px; margin-bottom: 4px; }
-  .brand-box span { font-size: 13px; color: var(--muted); }
+  .sec-link {
+    font-size: 13.5px; font-weight: 700; white-space: nowrap;
+    border-bottom: 1px solid var(--ink); padding-bottom: 2px;
+  }
+  .sec-link:hover { color: var(--accent); border-bottom-color: var(--accent); }
+  .filter-bar {
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 14px 20px 16px; margin-bottom: 22px;
+  }
+  .filter-row { display: flex; align-items: flex-start; gap: 10px; padding: 7px 0; }
+  .filter-row + .filter-row { border-top: 1px dashed var(--line); }
+  .filter-label {
+    flex: 0 0 58px; padding-top: 7px;
+    font-size: 11.5px; font-weight: 800; letter-spacing: 0.08em; color: var(--muted);
+  }
+  .chip-row { display: flex; flex-wrap: wrap; gap: 4px 4px; }
+  .chip {
+    border: 0; background: transparent; border-radius: 999px;
+    padding: 6px 11px; font-size: 13.5px; font-weight: 600; color: #55585E;
+    line-height: 1.25; cursor: pointer; white-space: nowrap;
+  }
+  .chip:hover { background: #F0EFEB; color: var(--ink); }
+  .chip.is-active { background: var(--ink); color: #fff; }
+  .filter-tools {
+    display: flex; align-items: center; gap: 10px 12px; flex-wrap: wrap;
+    border-top: 1px solid var(--line); margin-top: 9px; padding-top: 14px;
+  }
+  .catalog-search { position: relative; flex: 1 1 220px; min-width: 0; }
+  .catalog-search input {
+    width: 100%; border: 1px solid var(--line-strong); border-radius: var(--radius);
+    background: #fff; padding: 10px 34px 10px 12px;
+    font-size: 14px; font-family: inherit; outline: none;
+  }
+  .catalog-search input::placeholder { color: #9A9DA2; }
+  .catalog-search input:focus { border-color: var(--ink); }
+  .catalog-search svg {
+    position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+    width: 16px; height: 16px; color: var(--muted); pointer-events: none;
+  }
+  .sort-select {
+    border: 1px solid var(--line-strong); border-radius: var(--radius);
+    background-color: #fff;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23111214' stroke-width='1.6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 10px center;
+    -webkit-appearance: none; appearance: none;
+    padding: 10px 30px 10px 12px;
+    font-size: 13.5px; font-weight: 600; font-family: inherit; cursor: pointer;
+  }
+  .result-count { margin: 0 0 0 auto; font-size: 13.5px; font-weight: 700; white-space: nowrap; }
+  .result-count strong { color: var(--accent); }
 
-  /* Store Info */
-  .info-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 18px;
+  .product-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 22px 18px;
   }
-  .info-card {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 16px;
-    padding: 22px;
+  .p-card {
+    background: #fff; border: 1px solid #E8E6E0; border-radius: var(--radius);
+    overflow: hidden; display: flex; flex-direction: column;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
   }
-  .info-card h3 { margin: 0 0 12px; font-size: 18px; }
-  .info-list { display: grid; gap: 10px; font-size: 14.5px; }
-  .info-list div strong { display: inline-block; min-width: 78px; color: var(--muted); }
-  .map-btns {
-    display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
-    margin-top: 16px;
+  .p-card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(17, 18, 20, 0.09); }
+  .p-thumb { position: relative; aspect-ratio: 4 / 3; background: var(--img-bg); overflow: hidden; }
+  .p-thumb img { width: 100%; height: 100%; object-fit: contain; display: block; transition: transform 0.35s ease; }
+  .p-card:hover .p-thumb img { transform: scale(1.035); }
+  .badge {
+    position: absolute; top: 12px; left: 12px; z-index: 2;
+    display: inline-block; padding: 5px 9px; border-radius: 2px;
+    background: var(--ink); color: #fff;
+    font-size: 11px; font-weight: 800; letter-spacing: 0.07em; line-height: 1;
   }
-  .btn-sub {
-    background: var(--surface-2);
-    color: var(--ink);
-    padding: 10px 14px;
-    border-radius: 9px;
-    font-size: 13.5px;
-    font-weight: 700;
+  .badge-sale { background: var(--accent); }
+  .badge-sold { padding: 6px 10px; font-size: 12.5px; letter-spacing: 0.02em; }
+  .p-body { padding: 16px 16px 17px; display: flex; flex-direction: column; flex: 1; gap: 7px; }
+  .p-meta { display: flex; flex-wrap: wrap; gap: 5px; font-size: 11.5px; font-weight: 700; color: var(--muted); }
+  .p-meta span + span::before { content: "·"; margin-right: 5px; color: #C2C4C8; }
+  .p-meta .p-meta-sold { color: var(--accent); }
+  .p-title { margin: 0; font-size: 15.5px; font-weight: 800; line-height: 1.42; letter-spacing: -0.01em; }
+  .p-desc { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.58; }
+  .p-note { margin: 0; font-size: 12px; font-weight: 700; color: var(--accent-dark); line-height: 1.5; }
+  .p-price-row {
+    margin-top: auto; padding-top: 9px;
+    display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px;
+  }
+  .p-rate { font-size: 14px; font-weight: 800; color: var(--accent); }
+  .p-price { font-size: 19px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
+  .p-orig { font-size: 12.5px; color: #9A9DA2; text-decoration: line-through; }
+  .p-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 6px; }
+  .btn-buy, .btn-inq {
+    display: inline-flex; align-items: center; justify-content: center; text-align: center;
+    min-height: 42px; padding: 9px 6px; border-radius: 3px;
+    font-size: 13px; font-weight: 700; line-height: 1.25;
+  }
+  .btn-buy { background: var(--ink); color: #fff; }
+  .btn-buy:hover { background: var(--ink-2); }
+  .btn-inq { background: #fff; border: 1px solid var(--line-strong); color: var(--ink); }
+  .btn-inq:hover { border-color: var(--ink); }
+  .btn-sold, .btn-sold:hover { background: #E4E2DC; color: #6A6D73; cursor: default; pointer-events: none; }
+  .p-card.is-sold .p-thumb img { filter: grayscale(0.78); opacity: 0.72; }
+  .p-card.is-sold:hover { transform: none; box-shadow: none; }
+  .p-card.is-sold .p-title { color: #4E5157; }
+  .p-card.is-sold .p-price { color: var(--muted); }
+  .no-result {
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 44px 20px; text-align: center;
+  }
+  .no-result h3 { margin: 0 0 8px; font-size: 19px; font-weight: 800; letter-spacing: -0.01em; }
+  .no-result p { margin: 0 auto 16px; max-width: 520px; font-size: 14px; color: var(--muted); line-height: 1.65; }
+  .no-result .no-result-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
+  .btn-dark {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 42px; padding: 10px 18px; border-radius: 3px;
+    background: var(--ink); color: #fff; font-size: 13.5px; font-weight: 700; cursor: pointer; border: 0;
+  }
+  .btn-dark:hover { background: var(--ink-2); }
+  .btn-line {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 42px; padding: 10px 18px; border-radius: 3px;
+    background: #fff; border: 1px solid var(--line-strong); font-size: 13.5px; font-weight: 700; cursor: pointer;
+  }
+  .btn-line:hover { border-color: var(--ink); }
+  .catalog-note { margin: 18px 0 0; font-size: 12.5px; color: #8B8E94; line-height: 1.6; }
+
+  @media (max-width: 640px) {
+    .products { padding: 46px 0 56px; }
+    .filter-bar { padding: 10px 14px 14px; }
+    .filter-row { flex-direction: column; gap: 2px; }
+    .filter-label { flex-basis: auto; padding-top: 4px; }
+    .result-count { margin-left: 0; width: 100%; }
   }
 
-  /* Instagram */
-  .ig-cta-sm {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    background: linear-gradient(45deg, #F58529 0%, #DD2A7B 45%, #8134AF 75%, #515BD4 100%);
-    color: #fff;
-    font-size: 13px;
-    font-weight: 700;
-    padding: 9px 14px;
-    border-radius: 999px;
-    white-space: nowrap;
+  /* ============ Trail Collection ============ */
+  .trail { padding: 76px 0 84px; background: #fff; }
+  .trail-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .trail-card {
+    display: flex; flex-direction: column; overflow: hidden;
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
   }
-  .ig-cta-sm:hover { filter: brightness(1.06); }
-  .ig-cta-sm svg { width: 15px; height: 15px; flex-shrink: 0; }
-  @media (max-width: 680px) {
-    .ig-cta-sm span { display: none; }
-    .ig-cta-sm { padding: 9px 10px; }
-  }
-  .btn-ig {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    background: linear-gradient(45deg, #F58529 0%, #DD2A7B 45%, #8134AF 75%, #515BD4 100%);
-    color: #fff;
-    padding: 10px 14px;
-    border-radius: 9px;
-    font-size: 13.5px;
-    font-weight: 700;
-  }
-  .btn-ig:hover { filter: brightness(1.06); }
-  .btn-ig svg { width: 15px; height: 15px; flex-shrink: 0; }
-  .btn-band {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    background: #00C73C;
-    color: #fff;
-    padding: 10px 14px;
-    border-radius: 9px;
-    font-size: 13.5px;
-    font-weight: 700;
-  }
-  .btn-band:hover { filter: brightness(0.95); }
-  .btn-band svg { width: 15px; height: 15px; flex-shrink: 0; }
-  .btn-tistory {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    background: #EB531F;
-    color: #fff;
-    padding: 10px 14px;
-    border-radius: 9px;
-    font-size: 13.5px;
-    font-weight: 700;
-  }
-  .btn-tistory:hover { filter: brightness(0.95); }
-  .btn-tistory svg { width: 15px; height: 15px; flex-shrink: 0; }
+  .trail-card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(17, 18, 20, 0.09); }
+  .trail-thumb { aspect-ratio: 4 / 3; background: var(--img-bg); overflow: hidden; }
+  .trail-thumb img { width: 100%; height: 100%; object-fit: contain; display: block; transition: transform 0.35s ease; }
+  .trail-card:hover .trail-thumb img { transform: scale(1.035); }
+  .trail-body { padding: 18px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .trail-brand { font-size: 11px; font-weight: 800; letter-spacing: 0.15em; color: var(--accent); text-transform: uppercase; }
+  .trail-name { margin: 0; font-size: 17px; font-weight: 800; line-height: 1.36; letter-spacing: -0.015em; }
+  .trail-desc { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.58; }
+  .trail-foot { margin-top: auto; padding-top: 12px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .trail-price { font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; }
+  .trail-more { font-size: 12px; font-weight: 700; color: var(--muted); white-space: nowrap; }
+  .trail-card:hover .trail-more { color: var(--accent); }
+  @media (max-width: 860px) { .trail-grid { grid-template-columns: 1fr; } .trail { padding: 54px 0 60px; } }
 
-  footer {
-    background: var(--dark-band);
-    color: #9CA3AF;
-    padding: 32px 0;
-    font-size: 13px;
+  /* ============ Store ============ */
+  .store { background: var(--bg-soft); border-top: 1px solid var(--line); padding: 72px 0 68px; }
+  .store-head { max-width: 760px; margin-bottom: 28px; }
+  .store-head .sec-title { font-size: clamp(28px, 3.6vw, 44px); }
+  .store-head p { margin: 14px 0 0; font-size: 15px; color: var(--muted); line-height: 1.75; }
+  .store-card {
+    display: grid; grid-template-columns: 0.92fr 1.08fr;
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
   }
-  footer strong { color: #fff; }
-  .footer-sns {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 16px;
+  .store-visual {
+    position: relative; min-height: 420px; padding: 32px 30px;
+    display: flex; flex-direction: column; justify-content: flex-end;
+    color: #fff; background: #111214; overflow: hidden;
   }
+  .store-visual img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.5; }
+  .store-visual::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(0deg, rgba(10, 11, 13, 0.92) 0%, rgba(10, 11, 13, 0.48) 55%, rgba(10, 11, 13, 0.25) 100%);
+  }
+  .store-visual > div { position: relative; z-index: 1; }
+  .store-visual h3 { margin: 0 0 10px; font-size: clamp(20px, 2.2vw, 27px); line-height: 1.36; font-weight: 800; letter-spacing: -0.02em; }
+  .store-visual p { margin: 0 0 4px; font-size: 14px; color: rgba(255, 255, 255, 0.88); line-height: 1.6; }
+  .store-visual a.store-phone { display: inline-block; margin-top: 12px; font-size: 22px; font-weight: 800; letter-spacing: 0.01em; }
+  .store-visual a.store-phone:hover { color: #FFD6CF; }
+  .store-info { padding: 30px 32px 32px; }
+  .store-rows { margin: 0; padding: 0; display: grid; }
+  .store-row {
+    display: grid; grid-template-columns: 96px 1fr; gap: 12px;
+    padding: 12px 0; border-bottom: 1px solid var(--line);
+  }
+  .store-row dt { margin: 0; font-size: 12.5px; font-weight: 800; color: var(--muted); letter-spacing: 0.03em; padding-top: 1px; }
+  .store-row dd { margin: 0; font-size: 14px; line-height: 1.65; }
+  .store-row dd a { font-weight: 700; border-bottom: 1px solid var(--line-strong); }
+  .store-row dd a:hover { border-bottom-color: var(--ink); }
+  .store-row dd .sub { display: block; margin-top: 2px; font-size: 12.5px; color: var(--muted); }
+  .store-badges { display: flex; flex-wrap: wrap; gap: 7px; margin: 18px 0 0; }
+  .store-badge {
+    display: inline-flex; align-items: center; gap: 5px;
+    background: #F4F3EF; border: 1px solid var(--line); border-radius: 999px;
+    padding: 7px 12px; font-size: 12.5px; font-weight: 700; line-height: 1.2;
+  }
+  .store-badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); flex-shrink: 0; }
+  .map-btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .map-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    min-height: 42px; padding: 10px 15px; border-radius: 3px;
+    border: 1px solid var(--ink); background: #fff;
+    font-size: 13px; font-weight: 700; white-space: nowrap;
+  }
+  .map-btn:hover { background: var(--ink); color: #fff; }
+  .map-btn.map-kakao { background: #FEE500; border-color: #FEE500; color: #191919; }
+  .map-btn.map-kakao:hover { filter: brightness(0.95); }
+  .store-services {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 0;
+    margin-top: 46px; border-top: 1px solid var(--ink);
+  }
+  .service { padding: 22px 26px 4px 0; }
+  .service + .service { padding-left: 26px; border-left: 1px solid var(--line); }
+  .service .num { font-size: 11px; font-weight: 800; letter-spacing: 0.14em; color: var(--accent); }
+  .service h3 { margin: 8px 0 8px; font-size: 18px; font-weight: 800; letter-spacing: -0.015em; }
+  .service p { margin: 0; font-size: 13.5px; color: var(--muted); line-height: 1.7; }
+  @media (max-width: 960px) {
+    .store-card { grid-template-columns: 1fr; }
+    .store-visual { min-height: 290px; }
+  }
+  @media (max-width: 720px) {
+    .store { padding: 50px 0 48px; }
+    .store-info { padding: 22px 18px 24px; }
+    .store-visual { padding: 24px 20px; }
+    .store-row { grid-template-columns: 78px 1fr; gap: 10px; }
+    .store-services { grid-template-columns: 1fr; }
+    .service { padding: 18px 0 16px; }
+    .service + .service { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); }
+  }
+
+  /* ============ FAQ ============ */
+  .faq { padding: 68px 0 72px; background: #fff; }
+  .faq-list { display: grid; gap: 8px; margin-top: 22px; }
+  .faq-item { border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+  .faq-item summary {
+    list-style: none; cursor: pointer;
+    display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    padding: 16px 18px; font-size: 14.5px; font-weight: 700; line-height: 1.5;
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after {
+    content: "+"; flex: 0 0 auto; font-size: 20px; font-weight: 400; color: var(--muted); line-height: 1;
+  }
+  .faq-item[open] summary::after { content: "−"; color: var(--ink); }
+  .faq-item[open] summary { border-bottom: 1px solid var(--line); }
+  .faq-answer { padding: 15px 18px 17px; font-size: 13.5px; color: #4E5157; line-height: 1.75; }
+  .faq-answer a { font-weight: 700; border-bottom: 1px solid var(--line-strong); }
+
+  /* ============ Channels ============ */
+  .channels { background: var(--bg-soft); border-top: 1px solid var(--line); padding: 68px 0 72px; }
+  .channels-lead { margin: 12px 0 0; font-size: 14.5px; color: var(--muted); line-height: 1.7; }
+  .channel-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 12px; margin-top: 26px;
+  }
+  .channel-card {
+    display: flex; flex-direction: column; gap: 4px;
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 18px 18px 16px; transition: border-color 0.15s, transform 0.15s;
+  }
+  .channel-card:hover { border-color: var(--ink); transform: translateY(-3px); }
+  .channel-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .channel-name { font-size: 15px; font-weight: 800; letter-spacing: -0.01em; }
+  .channel-arrow { color: #A9ABB0; font-size: 15px; line-height: 1; }
+  .channel-card:hover .channel-arrow { color: var(--accent); }
+  .channel-desc { font-size: 12.5px; color: var(--muted); line-height: 1.55; }
+  .channel-handle { font-size: 11.5px; color: #9A9DA2; margin-top: 2px; }
+
+  /* ============ Footer ============ */
+  footer.site-footer { background: #fff; border-top: 1px solid var(--line); padding: 48px 0 0; overflow: hidden; }
+  .footer-top { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 28px; padding-bottom: 34px; }
+  .footer-brand strong { display: block; font-size: 17px; font-weight: 800; letter-spacing: 0.04em; }
+  .footer-brand p { margin: 8px 0 0; font-size: 13px; color: var(--muted); line-height: 1.75; }
+  .footer-nav { display: flex; flex-wrap: wrap; gap: 8px 18px; align-content: flex-start; justify-content: flex-end; font-size: 13px; font-weight: 600; }
+  .footer-nav a:hover { color: var(--accent); }
+  .footer-chips-title { margin: 0 0 10px; font-size: 11px; font-weight: 800; letter-spacing: 0.14em; color: var(--muted); text-transform: uppercase; }
+  .footer-sns { display: flex; flex-wrap: wrap; gap: 8px; padding-bottom: 30px; }
   .footer-sns a {
-    display: inline-block;
-    border: 1px solid rgba(255,255,255,0.16);
-    color: #E5E7EB;
-    padding: 7px 12px;
-    border-radius: 999px;
-    font-size: 12.5px;
-    font-weight: 600;
+    display: inline-flex; align-items: center; gap: 5px;
+    border: 1px solid var(--line-strong); border-radius: 999px;
+    padding: 7px 13px; font-size: 12.5px; font-weight: 600; color: var(--ink-2); background: #fff;
   }
-  .footer-sns a:hover { border-color: rgba(255,255,255,0.4); color: #fff; }
-  .footer-sns a.ig { border-color: rgba(221,42,123,0.55); color: #FF8AB6; }
-  .footer-sns a.band { border-color: rgba(0,199,60,0.55); color: #6EE7A8; }
-  .footer-sns a.tistory { border-color: rgba(235,83,31,0.6); color: #FFB08F; }
-
-  /* Relocation notice modal */
-  .reloc-backdrop {
-    position: fixed;
-    inset: 0;
-    z-index: 100;
-    background: rgba(15, 18, 22, 0.62);
-    backdrop-filter: blur(3px);
-    -webkit-backdrop-filter: blur(3px);
-    display: flex;
-    padding: 20px 16px;
-    overflow-y: auto;
-    overscroll-behavior: contain;
+  .footer-sns a:hover { border-color: var(--ink); color: var(--ink); }
+  .footer-legal {
+    display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between;
+    border-top: 1px solid var(--line); padding: 16px 0 8px;
+    font-size: 12px; color: #8B8E94; line-height: 1.6;
   }
-  .reloc-backdrop[hidden] { display: none; }
-  .reloc-modal {
-    position: relative;
-    width: 100%;
-    max-width: 470px;
-    margin: auto;
-    background: var(--surface);
-    border-radius: 20px;
-    overflow: hidden;
-    outline: none;
-    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
-    animation: relocIn 0.22s ease-out;
+  .footer-wordmark {
+    font-size: clamp(34px, 11.6vw, 152px);
+    font-weight: 800; letter-spacing: -0.03em; line-height: 0.92;
+    padding: 10px 0 18px; white-space: nowrap; text-align: center; color: var(--ink);
+    user-select: none;
   }
-  @keyframes relocIn {
-    from { opacity: 0; transform: translateY(12px) scale(0.98); }
-    to { opacity: 1; transform: none; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .reloc-modal { animation: none; }
-  }
-  .reloc-head {
-    position: relative;
-    background: var(--dark-band);
-    color: #fff;
-    padding: 24px 24px 20px;
-  }
-  .reloc-kicker {
-    display: inline-block;
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 0.12em;
-    color: #FF8A65;
-    background: rgba(217, 78, 40, 0.2);
-    padding: 4px 10px;
-    border-radius: 999px;
-    margin-bottom: 10px;
-  }
-  .reloc-head h2 {
-    margin: 0;
-    padding-right: 28px;
-    font-size: 20px;
-    line-height: 1.38;
-    letter-spacing: -0.02em;
-    word-break: keep-all;
-  }
-  .reloc-x {
-    position: absolute;
-    top: 14px;
-    right: 14px;
-    width: 34px;
-    height: 34px;
-    border: 0;
-    border-radius: 999px;
-    background: rgba(255, 255, 255, 0.12);
-    color: #fff;
-    font-size: 20px;
-    line-height: 1;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .reloc-x:hover { background: rgba(255, 255, 255, 0.24); }
-  .reloc-body { padding: 20px 24px 22px; }
-  .reloc-lead {
-    margin: 0 0 6px;
-    font-size: 14.5px;
-    font-weight: 600;
-    line-height: 1.55;
-    word-break: keep-all;
-  }
-  .reloc-old {
-    color: var(--muted);
-    text-decoration: line-through;
-    text-decoration-thickness: 1.5px;
-  }
-  .reloc-note {
-    margin: 0 0 16px;
-    font-size: 13px;
-    color: var(--muted);
-    line-height: 1.5;
-    word-break: keep-all;
-  }
-  .reloc-info { display: grid; gap: 9px; margin-bottom: 18px; }
-  .reloc-row {
-    display: grid;
-    grid-template-columns: 72px 1fr;
-    gap: 10px;
-    align-items: start;
-    background: var(--bg);
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    padding: 11px 13px;
-  }
-  .reloc-row .k {
-    font-size: 12.5px;
-    font-weight: 800;
-    color: var(--accent-dark);
-    line-height: 1.55;
-  }
-  .reloc-row .v {
-    font-size: 14px;
-    font-weight: 600;
-    line-height: 1.5;
-    word-break: keep-all;
-  }
-  .reloc-row .v small {
-    display: block;
-    margin-top: 2px;
-    font-size: 12.5px;
-    font-weight: 500;
-    color: var(--muted);
-  }
-  .reloc-actions {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
-  }
-  .reloc-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    min-height: 46px;
-    padding: 11px 10px;
-    border-radius: 11px;
-    font-size: 14px;
-    font-weight: 700;
-    text-align: center;
-    white-space: nowrap;
-    cursor: pointer;
-  }
-  .reloc-btn-map { background: var(--dark-band); color: #fff; }
-  .reloc-btn-map:hover { background: #2A2F37; }
-  .reloc-btn-kakao { background: #FEE500; color: #191919; }
-  .reloc-btn-kakao:hover { filter: brightness(0.96); }
-  .reloc-btn-close {
-    display: block;
-    width: 100%;
-    min-height: 44px;
-    margin-top: 8px;
-    border: 1.5px solid var(--line);
-    border-radius: 11px;
-    background: var(--surface);
-    color: var(--ink);
-    font-size: 14px;
-    font-weight: 700;
-    cursor: pointer;
-  }
-  .reloc-btn-close:hover { border-color: var(--accent); color: var(--accent-dark); }
-  .reloc-foot {
-    margin-top: 10px;
-    text-align: center;
-  }
-  .reloc-hide-today {
-    border: 0;
-    background: none;
-    color: var(--muted);
-    font-size: 12.5px;
-    font-weight: 600;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-    padding: 6px 10px;
-    cursor: pointer;
-  }
-  .reloc-hide-today:hover { color: var(--ink); }
-  @media (max-width: 520px) {
-    .reloc-backdrop { padding: 14px 12px; }
-    .reloc-head { padding: 20px 18px 16px; }
-    .reloc-head h2 { font-size: 18px; }
-    .reloc-body { padding: 16px 18px 18px; }
-    .reloc-row { grid-template-columns: 64px 1fr; padding: 10px 12px; }
-  }
-  @media (max-width: 360px) {
-    .reloc-actions { grid-template-columns: 1fr; }
+  @media (max-width: 760px) {
+    .footer-top { grid-template-columns: 1fr; gap: 20px; }
+    .footer-nav { justify-content: flex-start; }
   }
 </style>
 </head>
 <body>
+<a class="skip-link" href="#products">본문 바로가기</a>
 
-<header>
-  <div class="wrap nav-inner">
-    <a class="logo" href="#">
-      <span class="logo-en">BIKE &amp; MORE</span>
-      <span class="logo-ko">바이크앤모어</span>
+<header class="site-header">
+  <div class="wrap topbar">
+    <a class="brand" href="#" aria-label="바이크앤모어 홈으로">
+      <span class="brand-en">BIKE &amp; MORE</span>
+      <span class="brand-ko">바이크앤모어</span>
     </a>
-    <nav class="nav-links">
-      <a href="#products">스마트스토어 상품</a>
-      <a href="#brands">취급 브랜드</a>
-      <a href="#visit">매장 안내·오시는 길</a>
+    <form class="header-search" role="search" action="#products" onsubmit="return false;">
+      <label for="headerSearch" class="skip-link">모델 검색</label>
+      <input id="headerSearch" type="search" placeholder="모델명을 검색해보세요" autocomplete="off" enterkeyhint="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    </form>
+    <nav class="quick-links" aria-label="빠른 채널 링크">
+      <a href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener noreferrer">스마트스토어</a>
+      <a href="https://blog.naver.com/ssance11" target="_blank" rel="noopener noreferrer">블로그</a>
+      <a href="https://band.us/@bikeandmore" target="_blank" rel="noopener noreferrer">밴드</a>
+      <a href="https://bikeandmore.tistory.com/" target="_blank" rel="noopener noreferrer">티스토리</a>
+      <a href="https://pf.kakao.com/_ZhNxhG" target="_blank" rel="noopener noreferrer">카톡</a>
+      <a href="https://www.instagram.com/bikeandmore_official/" target="_blank" rel="noopener noreferrer">인스타</a>
     </nav>
-    <div style="display:flex; align-items:center; gap:8px;">
-      <a class="ig-cta-sm" href="https://www.instagram.com/bikeandmore_official/" target="_blank" rel="noopener" aria-label="인스타그램 @bikeandmore_official">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg><span>인스타그램</span>
-      </a>
-      <a class="band-cta-sm" href="https://band.us/@bikeandmore" target="_blank" rel="noopener" aria-label="네이버 밴드 @bikeandmore" title="네이버 밴드 @bikeandmore">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 19.5c0-3.2 2.9-5.5 6.5-5.5s6.5 2.3 6.5 5.5"/><circle cx="17.5" cy="9" r="2.4"/><path d="M16 14.3c3 .2 5.5 2.1 5.5 5.2"/></svg><span>네이버 밴드</span>
-      </a>
-      <a class="tistory-cta-sm" href="https://bikeandmore.tistory.com/" target="_blank" rel="noopener noreferrer" aria-label="티스토리 블로그 bikeandmore.tistory.com" title="티스토리 블로그 bikeandmore.tistory.com">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 5.5h16v3.4h-6.1V20h-3.8V8.9H4z"/></svg><span>티스토리</span>
-      </a>
-      <a class="store-cta-sm" href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener">네이버 스마트스토어 →</a>
+    <button type="button" class="menu-btn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileMenu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/></svg>
+    </button>
+  </div>
+  <nav class="cat-nav" aria-label="카테고리 내비게이션">
+    <div class="wrap cat-nav-inner">
+      <button type="button" class="cat-btn is-active" data-cat-filter="전체" data-scroll-after="true">전체</button>
+      <button type="button" class="cat-btn" data-cat-filter="로드" data-scroll-after="true">로드</button>
+      <button type="button" class="cat-btn" data-cat-filter="MTB" data-scroll-after="true">MTB</button>
+      <button type="button" class="cat-btn" data-cat-filter="E-MTB" data-scroll-after="true">E-MTB</button>
+      <button type="button" class="cat-btn" data-cat-filter="하이브리드" data-scroll-after="true">하이브리드</button>
+      <button type="button" class="cat-btn" data-cat-filter="미니벨로" data-scroll-after="true">미니벨로</button>
+      <button type="button" class="cat-btn" data-cat-filter="전기자전거" data-scroll-after="true">전기자전거</button>
+      <button type="button" class="cat-btn" data-cat-filter="부품/용품" data-scroll-after="true">부품/용품</button>
+      <button type="button" class="cat-btn" data-cat-filter="중고/특가" data-scroll-after="true">중고/특가</button>
+      <a class="cat-btn" href="#visit">매장 안내</a>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu" aria-label="모바일 메뉴">
+    <p class="mm-title">공식 채널</p>
+    <div class="mm-links">
+      <a href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener noreferrer">네이버 스마트스토어 <span class="arrow">↗</span></a>
+      <a href="https://blog.naver.com/ssance11" target="_blank" rel="noopener noreferrer">네이버 블로그 <span class="arrow">↗</span></a>
+      <a href="https://band.us/@bikeandmore" target="_blank" rel="noopener noreferrer">네이버 밴드 <span class="arrow">↗</span></a>
+      <a href="https://bikeandmore.tistory.com/" target="_blank" rel="noopener noreferrer">티스토리 <span class="arrow">↗</span></a>
+      <a href="https://pf.kakao.com/_ZhNxhG" target="_blank" rel="noopener noreferrer">카카오톡 채널 <span class="arrow">↗</span></a>
+      <a href="https://www.instagram.com/bikeandmore_official/" target="_blank" rel="noopener noreferrer">인스타그램 <span class="arrow">↗</span></a>
+      <a href="https://bizprofile.daangn.com/biz_accounts/1814317" target="_blank" rel="noopener noreferrer">당근 비즈프로필 <span class="arrow">↗</span></a>
+      <a href="https://www.facebook.com/profile.php?id=61597546873760" target="_blank" rel="noopener noreferrer">페이스북 <span class="arrow">↗</span></a>
+    </div>
+    <p class="mm-title">매장 안내</p>
+    <div class="mm-info">
+      <span>경기도 평택시 정암로 51, 1층 (다산한의원 옆)</span>
+      <span>월~토 10:00~19:30 / 일·공휴일 10:30~19:00</span>
+      <span>정기휴무 없음 · 신정/구정/추석 휴무</span>
+      <a class="phone" href="tel:031-667-4130">031-667-4130</a>
+      <a href="#visit">지도·오시는 길 보기 →</a>
     </div>
   </div>
 </header>
 
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="hero-kicker">평택 3대째 자전거 전문 매장 · 공식 온라인 스토어</span>
-      <h1>트렉 · 엠플로우 · 전기자전거,<br>매장 상담부터 온라인 구매까지</h1>
-      <p>경기도 평택시 정암로 51 바이크앤모어입니다. 산악·로드·생활자전거부터 AMFLOW e-MTB, 티윙(TEEWING) TURBO FORCE XT, 타이탄, 이지베이션 자토바이, 용품·부품까지 매장 시승과 네이버 스마트스토어 결제를 함께 운영하고 있습니다.</p>
-      <div class="hero-actions">
-        <a class="btn-naver" href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener">🛒 스마트스토어 전체 상품 보기</a>
-        <a class="btn-outline" href="tel:031-667-4130">📞 매장 전화 031-667-4130</a>
-        <a class="btn-kakao btn-hero" href="http://pf.kakao.com/_ZhNxhG/friend" target="_blank" rel="noopener">💛 카카오톡 채널 추가</a>
+<main>
+  <!-- ============ Hero slider ============ -->
+  <section class="hero" id="hero" aria-label="대표 소개">
+    <article class="hero-slide is-active" id="slide-1" aria-hidden="false">
+      <img src="img/teewing-turbo-force-xt-1.jpg" alt="바이크앤모어 전기MTB 컬렉션 — 티윙 TURBO FORCE XT 풀서스펜션 E-MTB" width="1200" height="900" fetchpriority="high">
+      <div class="hero-copy">
+        <div class="wrap">
+          <div class="hero-copy-inner">
+            <p class="hero-eyebrow">Electric MTB Collection</p>
+            <h1 class="hero-title">전기MTB 컬렉션</h1>
+            <p class="hero-sub">트렉 · 엠플로우 공식 대리점, 평택 바이크앤모어</p>
+            <div class="hero-cta">
+              <a class="btn-hero-primary" href="#products">컬렉션 살펴보기</a>
+              <a class="btn-hero-ghost" href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener noreferrer">스마트스토어</a>
+            </div>
+          </div>
+        </div>
       </div>
-    </div>
-    <div class="hero-card">
-      <h3>매장 &amp; 쇼핑몰 한눈에 보기</h3>
-      <div class="hero-facts">
-        <div><span>주소</span><span>경기 평택시 정암로 51, 1층</span></div>
-        <div><span>영업시간</span><span>월~토 10:00~19:30 / 일·공휴일 10:30~19:00</span></div>
-        <div><span>휴무</span><span>정기휴무 없음 · 신정/구정/추석 휴무</span></div>
-        <div><span>전화</span><span>031-667-4130 / 010-3775-2849</span></div>
-        <div><span>온라인몰</span><span>smartstore.naver.com/bikeshop1</span></div>
-        <div><span>인스타그램</span><span>@bikeandmore_official</span></div>
-        <div><span>네이버 밴드</span><a href="https://band.us/@bikeandmore" target="_blank" rel="noopener">@bikeandmore →</a></div>
-        <div><span>티스토리</span><a href="https://bikeandmore.tistory.com/" target="_blank" rel="noopener noreferrer">bikeandmore.tistory.com →</a></div>
-      </div>
-    </div>
-  </div>
-</section>
+    </article>
 
-<section id="products">
+    <article class="hero-slide" id="slide-2" aria-hidden="true">
+      <img src="img/amflow-pr-carbon.jpg" alt="엠플로우 AMFLOW PR 카본 프로 카본 전기MTB" width="1280" height="720">
+      <div class="hero-copy">
+        <div class="wrap">
+          <div class="hero-copy-inner">
+            <p class="hero-eyebrow">AMFLOW PR Carbon Pro</p>
+            <h2 class="hero-title">엠플로우 AMFLOW PR 카본 프로</h2>
+            <p class="hero-sub">M사이즈 · 카본 프레임 · Avinox M2S 최대 150Nm · 탈부착 800Wh · 고속 충전 · FOX 36 160mm · SRAM S1000 Eagle AXS 12단</p>
+            <p class="hero-price">7,600,000원 <small>M사이즈 특가 1대</small></p>
+            <div class="hero-cta">
+              <a class="btn-hero-primary" href="tel:031-667-4130">매장 문의 031-667-4130</a>
+              <a class="btn-hero-ghost" href="#products">컬렉션 살펴보기</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="hero-slide" id="slide-3" aria-hidden="true">
+      <img src="img/ecotitan-titan400-1.jpg" alt="에코드라이브 타이탄 400 (T-400) 접이식 전기자전거" width="1200" height="900">
+      <div class="hero-copy">
+        <div class="wrap">
+          <div class="hero-copy-inner">
+            <p class="hero-eyebrow">Eco Drive Titan 400</p>
+            <h2 class="hero-title">에코드라이브 타이탄 400 (T-400)</h2>
+            <p class="hero-sub">블랙 · 정격 500W(최대 700W) · 48V 13Ah · 등받이 포함 · 16인치 접이식 전기자전거</p>
+            <p class="hero-price">849,000원 <small>제주·도서산간 배송불가</small></p>
+            <div class="hero-cta">
+              <a class="btn-hero-primary" href="https://smartstore.naver.com/bikeshop1/products/13979268089" target="_blank" rel="noopener noreferrer">스마트스토어에서 보기</a>
+              <a class="btn-hero-ghost" href="tel:031-667-4130">전화 문의</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <div class="wrap hero-controls">
+      <div class="hero-dots" role="tablist" aria-label="배너 선택">
+        <button type="button" class="hero-dot is-active" role="tab" aria-selected="true" aria-label="1번 배너: 전기MTB 컬렉션"></button>
+        <button type="button" class="hero-dot" role="tab" aria-selected="false" aria-label="2번 배너: 엠플로우 AMFLOW PR 카본 프로"></button>
+        <button type="button" class="hero-dot" role="tab" aria-selected="false" aria-label="3번 배너: 에코드라이브 타이탄 400"></button>
+      </div>
+      <div class="hero-btns">
+        <button type="button" class="hero-ctrl" data-hero-prev aria-label="이전 배너">‹</button>
+        <button type="button" class="hero-ctrl hero-pause" data-hero-pause aria-label="배너 자동재생 멈춤">❚❚</button>
+        <button type="button" class="hero-ctrl" data-hero-next aria-label="다음 배너">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Statement & brand quick filter ============ -->
+  <section class="statement" id="brands">
+    <div class="wrap">
+      <p class="eyebrow">Bike &amp; More</p>
+      <h2 class="statement-title">타는 목적에 맞는 자전거를 골라 드립니다. 전기MTB부터 접이식 전기자전거까지, 사이즈와 사양·예산을 매장에서 직접 비교해 보세요.</h2>
+      <p class="statement-lead">할아버지부터 3대째 이어온 평택 자전거 전문점입니다. 트렉 공식 대리점·엠플로우 대리점으로 로드·MTB·E-MTB·전기자전거·미니벨로와 용품·부품을 갖추고, 구매 상담부터 정비·피팅·출고 후 관리까지 매장에서 책임집니다.</p>
+
+      <div class="brand-quick" aria-label="취급 브랜드">
+        <div class="brand-group">
+          <span class="brand-group-label">자전거</span>
+          <button type="button" class="brand-chip" data-brand-filter="트렉" data-scroll-after="true">트렉</button>
+          <button type="button" class="brand-chip" data-brand-filter="엠플로우" data-scroll-after="true">엠플로우</button>
+          <button type="button" class="brand-chip" data-brand-filter="티윙" data-scroll-after="true">티윙</button>
+          <button type="button" class="brand-chip" data-brand-filter="캐논데일" data-scroll-after="true">캐논데일</button>
+          <button type="button" class="brand-chip" data-brand-filter="X-LAB" data-scroll-after="true">X-LAB</button>
+          <button type="button" class="brand-chip" data-brand-filter="매디슨" data-scroll-after="true">매디슨</button>
+          <button type="button" class="brand-chip" data-brand-filter="캠프" data-scroll-after="true">캠프</button>
+          <button type="button" class="brand-chip" data-brand-filter="부크" data-scroll-after="true">부크</button>
+        </div>
+        <div class="brand-group">
+          <span class="brand-group-label">전기자전거</span>
+          <button type="button" class="brand-chip" data-brand-filter="타이탄" data-scroll-after="true">타이탄</button>
+          <button type="button" class="brand-chip" data-brand-filter="이지베이션" data-scroll-after="true">이지베이션</button>
+          <button type="button" class="brand-chip" data-brand-filter="모토벨로" data-scroll-after="true">모토벨로 <span class="handle">취급</span></button>
+        </div>
+        <div class="brand-group">
+          <span class="brand-group-label">용품</span>
+          <button type="button" class="brand-chip" data-brand-filter="SIDI" data-scroll-after="true">SIDI</button>
+        </div>
+        <p class="brand-note">‘취급’ 표시 브랜드는 현재 온라인 카탈로그에 등록된 모델이 없는 취급 브랜드입니다. 클릭하시면 매장 재고·주문 문의로 안내해 드립니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Product catalog ============ -->
+  <section class="products" id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">Collection</p>
+          <h2 class="sec-title">바이크앤모어 라인업</h2>
+        </div>
+        <a class="sec-link" href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener noreferrer">스마트스토어에서 모두 보기 →</a>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-row">
+          <span class="filter-label" id="catFilterLabel">카테고리</span>
+          <div class="chip-row" role="group" aria-labelledby="catFilterLabel">
+            <button type="button" class="chip is-active" data-cat-filter="전체" aria-pressed="true">전체</button>
+            <button type="button" class="chip" data-cat-filter="로드" aria-pressed="false">로드</button>
+            <button type="button" class="chip" data-cat-filter="MTB" aria-pressed="false">MTB</button>
+            <button type="button" class="chip" data-cat-filter="E-MTB" aria-pressed="false">E-MTB</button>
+            <button type="button" class="chip" data-cat-filter="하이브리드" aria-pressed="false">하이브리드</button>
+            <button type="button" class="chip" data-cat-filter="미니벨로" aria-pressed="false">미니벨로</button>
+            <button type="button" class="chip" data-cat-filter="전기자전거" aria-pressed="false">전기자전거</button>
+            <button type="button" class="chip" data-cat-filter="부품/용품" aria-pressed="false">부품/용품</button>
+            <button type="button" class="chip" data-cat-filter="중고/특가" aria-pressed="false">중고/특가</button>
+          </div>
+        </div>
+        <div class="filter-row">
+          <span class="filter-label" id="brandFilterLabel">브랜드</span>
+          <div class="chip-row" role="group" aria-labelledby="brandFilterLabel">
+            <button type="button" class="chip is-active" data-brand-filter="전체" aria-pressed="true">전체 브랜드</button>
+            <button type="button" class="chip" data-brand-filter="트렉" aria-pressed="false">트렉</button>
+            <button type="button" class="chip" data-brand-filter="엠플로우" aria-pressed="false">엠플로우</button>
+            <button type="button" class="chip" data-brand-filter="티윙" aria-pressed="false">티윙</button>
+            <button type="button" class="chip" data-brand-filter="캐논데일" aria-pressed="false">캐논데일</button>
+            <button type="button" class="chip" data-brand-filter="X-LAB" aria-pressed="false">X-LAB</button>
+            <button type="button" class="chip" data-brand-filter="매디슨" aria-pressed="false">매디슨</button>
+            <button type="button" class="chip" data-brand-filter="캠프" aria-pressed="false">캠프</button>
+            <button type="button" class="chip" data-brand-filter="타이탄" aria-pressed="false">타이탄</button>
+            <button type="button" class="chip" data-brand-filter="이지베이션" aria-pressed="false">이지베이션</button>
+            <button type="button" class="chip" data-brand-filter="부크" aria-pressed="false">부크</button>
+            <button type="button" class="chip" data-brand-filter="SIDI" aria-pressed="false">SIDI</button>
+            <button type="button" class="chip" data-brand-filter="모토벨로" aria-pressed="false">모토벨로 (취급)</button>
+          </div>
+        </div>
+        <div class="filter-tools">
+          <div class="catalog-search">
+            <label for="productSearch" class="skip-link">모델명 검색</label>
+            <input id="productSearch" type="search" placeholder="모델명을 검색해보세요" autocomplete="off">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          </div>
+          <select id="sortSelect" class="sort-select" aria-label="정렬방식">
+            <option value="recommended" selected>추천순</option>
+            <option value="price-asc">낮은 가격순</option>
+            <option value="price-desc">높은 가격순</option>
+            <option value="name">모델명순</option>
+          </select>
+          <p class="result-count" id="resultCount" aria-live="polite">전체 <strong>16</strong>개 모델</p>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+
+        <!-- 엠플로우 AMFLOW PR 카본 프로 (M) -->
+        <article class="p-card" data-order="1" data-cat="E-MTB 중고/특가" data-brand="엠플로우" data-price="7600000" data-name="엠플로우 AMFLOW PR 카본 프로 (M사이즈)" data-keywords="AMFLOW PR 카본 프로 엠플로우 전기MTB 카본 중고 특가 아비녹스 Avinox M2S 150Nm 800Wh">
+          <div class="p-thumb">
+            <img src="img/amflow-pr-carbon.jpg" alt="엠플로우 AMFLOW PR 카본 프로 M사이즈 카본 전기MTB" width="1280" height="720">
+            <span class="badge badge-sale">특가</span>
+          </div>
+          <div class="p-body">
+            <div class="p-meta"><span>E-MTB</span><span>중고·특가</span><span>엠플로우</span></div>
+            <h3 class="p-title">엠플로우 AMFLOW PR 카본 프로 (M사이즈)</h3>
+            <p class="p-desc">카본 프레임 · Avinox M2S 최대 150Nm · 탈부착 800Wh · 고속 충전 · FOX 36 160mm · Float X 150mm · SRAM S1000 Eagle AXS 12단</p>
+            <p class="p-note">홍보용 특가 1대 · 구성품 전부 있음 · 매장 시연·전화 문의</p>
+            <div class="p-price-row">
+              <span class="p-price">7,600,000원</span>
+            </div>
+            <div class="p-actions">
+              <a class="btn-buy" href="tel:031-667-4130" aria-label="엠플로우 AMFLOW PR 카본 프로 전화 문의 031-667-4130">전화 문의</a>
+              <a class="btn-inq" href="https://www.instagram.com/p/DhPEqi4uG3o/" target="_blank" rel="noopener noreferrer" aria-label="엠플로우 AMFLOW PR 카본 프로 인스타그램 릴스 보기">릴스 보기</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 트렉 레일+ 8 (27년형) -->
+        <article class="p-card" data-order="2" data-cat="E-MTB" data-brand="트렉" data-price="8690000" data-name="트렉 레일+ 8 (27년형)" data-keywords="TREK Rail+ 8 레일 플러스 8 27년형 전기MTB 트렉">
+          <div class="p-thumb">
+            <img src="img/trek-rail-plus-8-27.jpg" alt="트렉 레일+ 8 (27년형) 27년형 신차 전기MTB" width="1400" height="1050">
+            <span class="badge">NEW</span>
+          </div>
+          <div class="p-body">
+            <div class="p-meta"><span>E-MTB</span><span>트렉</span></div>
+            <h3 class="p-title">트렉 레일+ 8 (27년형)</h3>
+            <p class="p-desc">M사이즈 · 27년형 신차 · 트렉 전기MTB · 매장 방문·전화 문의</p>
+            <div class="p-price-row">
+              <span class="p-price">8,690,000원</span>
+            </div>
+            <div class="p-actions">
+              <a class="btn-buy" href="https://blog.naver.com/ssance11/224529801270" target="_blank" rel="noopener noreferrer" aria-label="트렉 레일+ 8 (27년형) 네이버 블로그 후기 보기">블로그 후기</a>
+              <a class="btn-inq" href="tel:031-667-4130" aria-label="트렉 레일+ 8 (27년형) 전화 문의 031-667-4130">전화 문의</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 에코드라이브 타이탄 400 (T-400) -->
+        <article class="p-card" data-order="3" data-cat="전기자전거" data-brand="타이탄" data-price="849000" data-name="에코드라이브 타이탄 400 (T-400)" data-keywords="ECO DRIVE TITAN 400 T-400 타이탄 400 전기자전거 48V 13Ah 16인치">
+          <div class="p-thumb">
+            <img src="img/ecotitan-titan400-1.jpg" alt="에코드라이브 타이탄 400 (T-400) 블랙 48V 13Ah 등받이 포함 16인치 전기자전거" width="1200" height="900">
+            <span class="badge">NEW</span>
+          </div>
+          <div class="p-body">
+            <div class="p-meta"><span>전기자전거</span><span>타이탄</span></div>
+            <h3 class="p-title">에코드라이브 타이탄 400 (T-400)</h3>
+            <p class="p-desc">블랙 · 정격 500W(최대 700W) · 48V 13Ah · 등받이 포함 · 16인치 · 택배 30,000원 · 매장 수령</p>
+            <p class="p-note">제주·도서산간 배송불가</p>
+            <div class="p-price-row">
+              <span class="p-price">849,000원</span>
+            </div>
+            <div class="p-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/bikeshop1/products/13979268089" target="_blank" rel="noopener noreferrer" aria-label="에코드라이브 타이탄 400 (T-400) 스마트스토어에서 보기">스마트스토어</a>
+              <a class="btn-inq" href="tel:031-667-4130" aria-label="에코드라이브 타이탄 400 (T-400) 전화 문의 031-667-4130">전화 문의</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 이지베이션 BS슬릭(ST) -->
+        <article class="p-card" data-order="4" data-cat="전기자전거" data-brand="이지베이션" data-price="1520000" data-name="이지베이션 BS슬릭(ST)" data-keywords="EZVATION BS SLEEK ST 이지베이션 BS슬릭 전기자전거 48V 20Ah 정격 500W 최대 850W">
+          <div class="p-thumb">
+            <img src="img/ezvation-bs-sleek-st-1.jpg" alt="이지베이션 BS슬릭(ST) 정격 500W · 최대 850W 48V 20Ah 전기자전거" width="1200" height="900">
+            <span class="badge">NEW</span>
+          </div>
+          <div class="p-body">
+            <div class="p-meta"><span>전기자전거</span><span>이지베이션</span></div>
+            <h3 class="p-title">이지베이션 BS슬릭(ST)</h3>
+            <p class="p-desc">정격 500W · 최대 850W · LG 48V 20Ah(소화팩) · 시마노 7단 · 유압 브레이크 · 매장 수령/배송 상담</p>
+            <div class="p-price-row">
+              <span class="p-price">1,520,000원</span>
+            </div>
+            <div class="p-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/bikeshop1/products/13975814160" target="_blank" rel="noopener noreferrer" aria-label="이지베이션 BS슬릭(ST) 스마트스토어에서 보기">스마트스토어</a>
+              <a class="btn-inq" href="tel:031-667-4130" aria-label="이지베이션 BS슬릭(ST) 전화 문의 031-667-4130">전화 문의</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 캐논데일 모테라 네오 카본 LT 2 (중고 · M) · 판매완료 -->
+        <article class="p-card is-sold" data-order="5" data-cat="E-MTB 중고/특가" data-brand="캐논데일" data-price="4000000" data-name="캐논데일 모테라 네오 카본 LT 2 (중고 · M)" data-keywords="CANNONDALE MOTERRA NEO CARBON LT2 모테라 캐논데일 전기MTB 중고 판매완료">
+          <div class="p-thumb">
+            <img src="img/cannondale-moterra-lt2-m-1.jpg" alt="캐논데일 모테라 네오 카본 LT 2 (중고 · M) 카본 eMTB — 판매완료" width="1200" height="900">
+            <span class="badge badge-sold">판매완료</span>
+          </div>
+          <div class="p-body">
+            <div class="p-meta"><span class="p-meta-sold">판매완료</span><span>E-MTB</span><span>중고</span><span>캐논데일</span></div>
+            <h3 class="p-title">캐논데일 모테라 네오 카본 LT 2 (중고 · M)</h3>
+            <p class="p-desc">주행거리 570km · 보쉬 퍼포먼스 라인 CX 750Wh · RockShox ZEB 170mm · 코일 샥 · 시마노 SLX 브레이크 · 장착품 포함 · 택배 시 착불 50,000원</p>
+            <div class="p-price-row">
+              <span class="p-price">4,000,000원</span>
+            </div>
+            <div class="p-actions">
+              <span class="btn-buy btn-sold" aria-disabled="true" title="판매완료된 상품입니다">판매완료</span>
+              <a class="btn-inq" href="tel:031-667-4130" aria-label="캐논데일 모테라 네오 카본 LT 2 전화 문의 031-667-4130">전화 문의</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 캠프 빅터 Z9 -->
+        <article class="p-card" data-order="6" data-cat="미니벨로" data-brand="캠프" data-price="550000" data-name="캠프 빅터 Z9 (CAMP VICTOR Z9) 20인치(451) 18단 접이식 미니벨로 (블랙)" data-keywords="CAMP VICTOR Z9 캠프 빅터 Z9 미니벨로 접이식 20인치 451 18단">
+          <div class="p-thumb">
+            <img src="img/camp-victor-z9-black-1.jpg" alt="캠프 빅터 Z9 (CAMP VICTOR Z9) 블랙 20인치 451 18단 접이식 미니벨로" width="1200" height="900">
+            <span class="badge badge-sale">SALE</span>
+          </div>
+          <div class="p-body">
+            <div class="p-meta"><span>미니벨로</span><span>캠프</span></div>
+            <h3 class="p-title">캠프 빅터 Z9 (CAMP VICTOR Z9) 20인치(451) 18단 접이식 미니벨로 (블랙)</h3>
+            <p class="p-desc">20인치(451) 18단 접이식 미니벨로 · 알루미늄 프레임 · 시마노 SORA 뒷드레일러 · 유압 디스크 브레이크 · KC B401R069-21001A · 무료배송·매장 직접수령</p>
+            <div class="p-price-row">
+              <span class="p-rate">5%</span>
+              <span class="p-price">550,000원</span>
+              <span class="p-orig">580,000원</span>
+            </div>
+            <div class="p-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/bikeshop1/products/13971401933" target="_blank" rel="noopener noreferrer" aria-label="캠프 빅터 Z9 스마트스토어에서 보기">스마트스토어</a>
+              <a class="btn-inq" href="tel:031-667-4130" aria-label="캠프 빅터 Z9 전화 문의 031-667-4130">전화 문의</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 트렉 슈퍼캘리버 SL 9.6 (M) -->
+        <article class="p-card" data-order="7" data-cat="MTB" data-brand="트렉" data-price="4700000" data-name="트렉 슈퍼캘리버 SL 9.6 (M사이즈)" data-keywords="TREK SUPERCALIBER SL 9.6 슈퍼캘리버 카본 XC MTB 트렉">
+          <div class="p-thumb">
+            <img src="img/trek-supercaliber-sl96-m-1.jpg" alt="트렉(TREK) 슈퍼캘리버 SL 9.6 M사이즈 카본 크로스컨트리 MTB" width="1200" height="900">
+            <span class="badge">NEW</span>
+          </div>
+          <div class="p-body">
+            <div class="p-meta"><span>MTB</span><span>트렉</span></div>
+            <h3 class="p-title">트렉(TREK) 슈퍼캘리버 SL 9.6 (M사이즈) 카본 크로스컨트리 MTB</h3>
+            <p class="p-desc">SL OCLV 카본 프레임 · 락샥 레콘 골드 RL 110mm · IsoStrut 리어 서스펜션 · 시마노 데오레/SLX 12단 · M사이즈 13.28kg · 무료배송·매장 직접수령</p>
+            <div class="p-price-row">
+              <span class="p-price">4,700,000원</span>
+            </div>
+            <div class="p-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/bikeshop1/products/13969040046" target="_blank" rel="noopener noreferrer" aria-label="트렉 슈퍼캘리버 SL 9.6 스마트스토어에서 보기">스마트스토어</a>
+              <a class="btn-inq" href="tel:031-667-4130" aria-label="트렉 슈퍼캘리버 SL 9.6 전화 문의 031-667-4130">전화 문의</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 매디슨바이크 델타 10SE Gen2 -->
+        <article class="p-card" data-order="8" data-cat="미니벨로" data-brand="매디슨" data-price="690000" data-name="매디슨바이크 델타 10SE Gen2 (무광 블랙 · 20인치 451 접이식 미니벨로)" data-keywords="MADISON DELTA 10SE Gen2 매디슨 델타 미니벨로 접이식 20인치 451">
+          <div class="p-thumb">
+            <img src="img/delta-10se-1.jpg" alt="매디슨바이크 델타 10SE Gen2 무광 블랙 20인치 451 접이식 미니벨로" width="1200" height="1200">
+            <span class="badge badge-sale">SALE</span>
+          </div>
+          <div class="p-body">
+            <div class="p-meta"><span>미니벨로</span><span>매디슨</span></div>
+            <h3 class="p-title">매디슨바이크 델타 10SE Gen2 (무광 블랙 · 20인치 451 접이식 미니벨로)</h3>
+            <p class="p-desc">20인치 451 하이림 · 시마노 MT200 유압 디스크 · LTWOO 10단(11-42T) · 12.4kg · 폴딩 워킹 · 무료배송·매장 직접수령</p>
+            <div class="p-price-row">
+              <span class="p-rate">13%</span>
+              <span class="p-price">690,000원</span>
+              <span class="p-orig">790,000원</span>
+            </div>
+            <div class="p-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/bikeshop1/products/13966425624" target="_blank" rel="noopener noreferrer" aria-label="매디슨바이크 델타 10SE Gen2 스마트스토어에서 보기">스마트스토어</a>
+              <a class="btn-inq" href="tel:031-667-4130" aria-label="매디슨바이크 델타 10SE Gen2 전화 문의 031-667-4130">전화 문의</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 타이탄 700 -->
+        <article class="p-card" data-order="9" data-cat="전기자전거" data-brand="타이탄" data-price="1149000" data-name="타이탄 700 (ECO DRIVE-T700 · T-700S · 블랙) 48V 21Ah 20인치 접이식 전기자전거" data-keywords="ECO DRIVE T700 T-700S 타이탄 700 접이식 전기자전거 48V 21Ah 500W">
+          <div class="p-thumb">
+            <img src="img/titan-700-black-1.jpg" alt="타이탄 700 (ECO DRIVE-T700) 블랙 20인치 접이식 전기자전거" width="1200" height="900">
+            <span class="badge">NEW</span>
+          </div>
+          <div class="p-body">
+            <div class="p-meta"><span>전기자전거</span><span>타이탄</span></div>
+            <h3 class="p-title">타이탄 700 (ECO DRIVE-T700 · T-700S · 블랙) 48V 21Ah 20인치 접이식 전기자전거</h3>
+            <p class="p-desc">48V 21Ah 분리형 배터리 · 500W 모터 · PAS·스로틀 겸용 · 시마노 7단 · 20×2.35 광폭타이어 · 접이식 프레임 · 전륜 서스펜션 · LED 계기판 · KC B401R177-23001 · 무료배송·직접수령</p>
+            <div class="p-price-row">
+              <span class="p-price">1,149,000원</span>
+            </div>
+            <div class="p-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/bikeshop1/products/13963050849" target="_blank" rel="noopener noreferrer" aria-label="타이탄 700 스마트스토어에서 보기">스마트스토어</a>
+              <a class="btn-inq" href="tel:031-667-4130" aria-label="타이탄 700 전화 문의 031-667-4130">전화 문의</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- X-LAB AD7 -->
+        <article class="p-card" data-order="10" data-cat="로드" data-brand="X-LAB" data-price="3900000" data-name="X-LAB AD7 (블랙 · M) 카본 에어로 로드자전거 105 Di2" data-keywords="XLAB AD7 X-LAB 에어로 카본 로드자전거 105 Di2">
+          <div class="p-thumb">
+            <img src="img/xlab-ad7-black-m.jpg" alt="X-LAB AD7 블랙 (M) 카본 에어로 로드자전거" width="1200" height="900">
+            <span class="badge">NEW</span>
+          </div>
+          <div class="p-body">
+            <div class="p-meta"><span>로드</span><span>X-LAB</span></div>
+            <h3 class="p-title">X-LAB AD7 (블랙 · M) 카본 에어로 로드자전거 105 Di2</h3>
+            <p class="p-desc">에어로 카본 프레임 · 시마노 105 Di2 전동 구동계 · Branta 파워미터 크랭크 · 일체형 카본 핸들바 · Branta C45 SL 카본 휠셋 · 약 8.2kg · M (170~178cm) · 할인가 전화문의 · 무료 탁송·직접수령</p>
+            <div class="p-price-row">
+              <span class="p-price">3,900,000원</span>
+            </div>
+            <div class="p-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/bikeshop1/products/13959938181" target="_blank" rel="noopener noreferrer" aria-label="X-LAB AD7 스마트스토어에서 보기">스마트스토어</a>
+              <a class="btn-inq" href="tel:031-667-4130" aria-label="X-LAB AD7 전화 문의 031-667-4130">전화 문의</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 트렉 도마니 SL 6 Gen 4 -->
+        <article class="p-card" data-order="11" data-cat="로드" data-brand="트렉" data-price="2990000" data-name="트렉 도마니 SL 6 Gen 4 (4세대) 카본 로드자전거 105 Di2" data-keywords="TREK DOMANE SL6 Gen4 도마니 로드 카본 105 Di2">
+          <div class="p-thumb">
+            <img src="img/trek-domane-sl6-gen4.jpg" alt="트렉 도마니 SL 6 Gen 4 카본 로드자전거" width="1200" height="1200">
+            <span class="badge">NEW</span>
+          </div>
+          <div class="p-body">
+            <div class="p-meta"><span>로드</span><span>트렉</span></div>
+            <h3 class="p-title">트렉 도마니 SL 6 Gen 4 (4세대) 카본 로드자전거 105 Di2</h3>
+            <p class="p-desc">카본 105 Di2 · 사이즈 47 · 무료 탁송·직접수령</p>
+            <div class="p-price-row">
+              <span class="p-price">2,990,000원</span>
+            </div>
+            <div class="p-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/bikeshop1/products/13954629744" target="_blank" rel="noopener noreferrer" aria-label="트렉 도마니 SL 6 Gen 4 스마트스토어에서 구매하기">스마트스토어</a>
+              <a class="btn-inq" href="tel:031-667-4130" aria-label="트렉 도마니 SL 6 Gen 4 전화 문의 031-667-4130">전화 문의</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 티윙 TURBO FORCE XT -->
+        <article class="p-card" data-order="12" data-cat="E-MTB" data-brand="티윙" data-price="8990000" data-name="티윙 TURBO FORCE XT 전기 산악자전거 E-MTB (사이즈 M / L)" data-keywords="TEEWING TURBO FORCE XT 티윙 전기MTB E-MTB 800Wh 29인치">
+          <div class="p-thumb">
+            <img src="img/teewing-turbo-force-xt-1.jpg" alt="티윙 TURBO FORCE XT 전기 산악자전거 E-MTB" width="1200" height="900">
+            <span class="badge">NEW</span>
+          </div>
+          <div class="p-body">
+            <div class="p-meta"><span>E-MTB</span><span>티윙</span></div>
+            <h3 class="p-title">티윙 TURBO FORCE XT 전기 산악자전거 E-MTB (사이즈 M / L)</h3>
+            <p class="p-desc">36V 800Wh · 29인치 풀서스펜션 e-MTB · 할인가 전화문의 · M / L 사이즈 · 무료 탁송·직접수령</p>
+            <div class="p-price-row">
+              <span class="p-price">8,990,000원</span>
+            </div>
+            <div class="p-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/bikeshop1/products/13954507126" target="_blank" rel="noopener noreferrer" aria-label="티윙 TURBO FORCE XT 스마트스토어에서 구매하기">스마트스토어</a>
+              <a class="btn-inq" href="tel:031-667-4130" aria-label="티윙 TURBO FORCE XT 전화 문의 031-667-4130">전화 문의</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 부크 VOOK ONE 2.0 -->
+        <article class="p-card" data-order="13" data-cat="로드" data-brand="부크" data-price="1357000" data-name="부크 VOOK ONE 2.0 초경량 입문용 로드자전거 1x13단 (평택 바이크앤모어)" data-keywords="VOOK ONE 2.0 부크 로드자전거 1x13단 입문">
+          <div class="p-thumb">
+            <img src="img/vook-one-2.jpg" alt="부크 VOOK ONE 2.0 초경량 입문용 로드자전거" width="750" height="750">
+          </div>
+          <div class="p-body">
+            <div class="p-meta"><span>로드</span><span>부크</span></div>
+            <h3 class="p-title">부크 VOOK ONE 2.0 초경량 입문용 로드자전거 1x13단 (평택 바이크앤모어)</h3>
+            <p class="p-desc">초경량 입문용 로드자전거 · 1x13단 · 스마트스토어 최대할인가 기준</p>
+            <div class="p-price-row">
+              <span class="p-price">1,357,000원</span>
+              <span class="p-orig">1,360,000원</span>
+            </div>
+            <div class="p-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/bikeshop1/products/13702539421" target="_blank" rel="noopener noreferrer" aria-label="부크 VOOK ONE 2.0 스마트스토어에서 구매하기">스마트스토어</a>
+              <a class="btn-inq" href="tel:031-667-4130" aria-label="부크 VOOK ONE 2.0 전화 문의 031-667-4130">전화 문의</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- [중고] AMFLOW PX 카본 STANDARD -->
+        <article class="p-card" data-order="14" data-cat="E-MTB 중고/특가" data-brand="엠플로우" data-price="9097000" data-name="[중고] AMFLOW PX 카본 STANDARD E-바이크 사이즈M (평택 바이크앤모어)" data-keywords="AMFLOW PX 카본 스탠다드 STANDARD 중고 전기MTB 엠플로우">
+          <div class="p-thumb">
+            <img src="img/amflow-px-carbon.jpg" alt="AMFLOW PX 카본 STANDARD E-바이크" width="750" height="750">
+            <span class="badge">MD</span>
+          </div>
+          <div class="p-body">
+            <div class="p-meta"><span>E-MTB</span><span>중고·특가</span><span>엠플로우</span></div>
+            <h3 class="p-title">[중고] AMFLOW PX 카본 STANDARD E-바이크 사이즈M (평택 바이크앤모어)</h3>
+            <p class="p-desc">AMFLOW PX 카본 STANDARD · 사이즈 M · 중고 · 스마트스토어 최대할인가 기준</p>
+            <div class="p-price-row">
+              <span class="p-price">9,097,000원</span>
+              <span class="p-orig">9,100,000원</span>
+            </div>
+            <div class="p-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/bikeshop1/products/13700425791" target="_blank" rel="noopener noreferrer" aria-label="AMFLOW PX 카본 STANDARD 스마트스토어에서 구매하기">스마트스토어</a>
+              <a class="btn-inq" href="tel:031-667-4130" aria-label="AMFLOW PX 카본 STANDARD 전화 문의 031-667-4130">전화 문의</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 트렉 라인 콤프 MTB 그립 세트 -->
+        <article class="p-card" data-order="15" data-cat="부품/용품" data-brand="트렉" data-price="19900" data-name="트렉 라인 콤프 MTB 그립 세트" data-keywords="TREK LINE COMP MTB GRIP 트렉 라인 콤프 그립 용품 부품">
+          <div class="p-thumb">
+            <img src="img/trek-line-comp-grips.jpg" alt="트렉 라인 콤프 MTB 그립 세트" width="750" height="750">
+          </div>
+          <div class="p-body">
+            <div class="p-meta"><span>부품/용품</span><span>트렉</span></div>
+            <h3 class="p-title">트렉 라인 콤프 MTB 그립 세트</h3>
+            <p class="p-desc">트렉 정품 MTB 그립 세트 · 배송비 5,000원</p>
+            <div class="p-price-row">
+              <span class="p-price">19,900원</span>
+            </div>
+            <div class="p-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/bikeshop1/products/13657274071" target="_blank" rel="noopener noreferrer" aria-label="트렉 라인 콤프 MTB 그립 세트 스마트스토어에서 구매하기">스마트스토어</a>
+              <a class="btn-inq" href="tel:031-667-4130" aria-label="트렉 라인 콤프 MTB 그립 세트 전화 문의 031-667-4130">전화 문의</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- SIDI 그래블 (GRAVEL MTB) -->
+        <article class="p-card" data-order="16" data-cat="부품/용품" data-brand="SIDI" data-price="165000" data-name="SIDI 그래블 (GRAVEL MTB)" data-keywords="SIDI GRAVEL MTB 그래블 슈즈 라이딩 슈즈 용품">
+          <div class="p-thumb">
+            <img src="img/sidi-gravel-mtb.jpg" alt="SIDI 그래블 MTB 슈즈" width="750" height="750">
+          </div>
+          <div class="p-body">
+            <div class="p-meta"><span>부품/용품</span><span>SIDI</span></div>
+            <h3 class="p-title">SIDI 그래블 (GRAVEL MTB)</h3>
+            <p class="p-desc">그래블·MTB 라이딩 슈즈 · 스마트스토어 최대할인가 기준</p>
+            <div class="p-price-row">
+              <span class="p-price">165,000원</span>
+              <span class="p-orig">168,000원</span>
+            </div>
+            <div class="p-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/bikeshop1/products/8790300126" target="_blank" rel="noopener noreferrer" aria-label="SIDI 그래블 MTB 슈즈 스마트스토어에서 구매하기">스마트스토어</a>
+              <a class="btn-inq" href="tel:031-667-4130" aria-label="SIDI 그래블 MTB 슈즈 전화 문의 031-667-4130">전화 문의</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="no-result" id="noResult" hidden>
+        <h3 id="noResultTitle">조건에 맞는 모델이 없습니다</h3>
+        <p id="noResultDesc">다른 카테고리·브랜드로 찾아보시거나, 매장 재고·주문 문의 031-667-4130으로 확인해 주세요.</p>
+        <div class="no-result-actions">
+          <a class="btn-dark" href="tel:031-667-4130">전화 문의 031-667-4130</a>
+          <button type="button" class="btn-line" id="resetFilter">필터 초기화</button>
+        </div>
+      </div>
+
+      <p class="catalog-note">표시 가격은 변동될 수 있으니 방문 전 전화 확인을 부탁드립니다. 판매완료 상품은 재고 문의를 환영합니다. · 위치: 경기도 평택시 정암로 51 1층 (다산한의원 옆)</p>
+    </div>
+  </section>
+
+  <!-- ============ Trail Collection ============ -->
+  <section class="trail" id="trail">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">Electric MTB</p>
+          <h2 class="sec-title">Trail Collection</h2>
+        </div>
+        <a class="sec-link" href="#products">E-MTB 전체 보기 →</a>
+      </div>
+      <div class="trail-grid">
+        <a class="trail-card" href="#products" data-trail-search="레일+ 8" aria-label="트렉 레일+ 8 (27년형) 8,690,000원 — 카탈로그에서 보기">
+          <div class="trail-thumb">
+            <img src="img/trek-rail-plus-8-27.jpg" alt="트렉 레일+ 8 (27년형) 전기MTB" width="1400" height="1050">
+          </div>
+          <div class="trail-body">
+            <span class="trail-brand">Trek</span>
+            <h3 class="trail-name">트렉 레일+ 8 (27년형)</h3>
+            <p class="trail-desc">M사이즈 · 27년형 신차 · 트렉 공식 대리점 보증</p>
+            <div class="trail-foot">
+              <span class="trail-price">8,690,000원</span>
+              <span class="trail-more">컬렉션에서 보기 →</span>
+            </div>
+          </div>
+        </a>
+        <a class="trail-card" href="#products" data-trail-search="PR 카본 프로" aria-label="엠플로우 AMFLOW PR 카본 프로 7,600,000원 — 카탈로그에서 보기">
+          <div class="trail-thumb">
+            <img src="img/amflow-pr-carbon.jpg" alt="엠플로우 AMFLOW PR 카본 프로 전기MTB" width="1280" height="720">
+          </div>
+          <div class="trail-body">
+            <span class="trail-brand">AMFLOW</span>
+            <h3 class="trail-name">엠플로우 AMFLOW PR 카본 프로</h3>
+            <p class="trail-desc">M사이즈 · Avinox M2S 최대 150Nm · 탈부착 800Wh · FOX 36 160mm</p>
+            <div class="trail-foot">
+              <span class="trail-price">7,600,000원</span>
+              <span class="trail-more">컬렉션에서 보기 →</span>
+            </div>
+          </div>
+        </a>
+        <a class="trail-card" href="#products" data-trail-search="티윙" aria-label="티윙 TURBO FORCE XT 8,990,000원 — 카탈로그에서 보기">
+          <div class="trail-thumb">
+            <img src="img/teewing-turbo-force-xt-1.jpg" alt="티윙 TURBO FORCE XT 전기MTB" width="1200" height="900">
+          </div>
+          <div class="trail-body">
+            <span class="trail-brand">TEEWING</span>
+            <h3 class="trail-name">티윙 TURBO FORCE XT</h3>
+            <p class="trail-desc">36V 800Wh · 29인치 풀서스펜션 e-MTB · 사이즈 M / L</p>
+            <div class="trail-foot">
+              <span class="trail-price">8,990,000원</span>
+              <span class="trail-more">컬렉션에서 보기 →</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Store ============ -->
+  <section class="store" id="visit">
+    <div class="wrap">
+      <div class="store-head">
+        <p class="eyebrow">Store</p>
+        <h2 class="sec-title">Pyeongtaek Bike &amp; More</h2>
+        <p>평택 정암로 바이크앤모어 매장에서 모든 라인업을 직접 만나볼 수 있습니다. 이충동·서정동 일대에서 트렉(Trek) 공식 대리점으로 운영되는 자전거 판매점으로, 로드·MTB·전기MTB 라인업과 함께 구매 후 정비와 점검까지 매장에서 이어집니다. 처음 고르는 분도 타는 목적과 예산, 키에 맞는 사이즈부터 차근차근 맞춰 드립니다.</p>
+      </div>
+
+      <div class="store-card">
+        <div class="store-visual">
+          <img src="img/store.jpg" alt="평택 정암로 바이크앤모어 매장 내부" width="1400" height="1050">
+          <div>
+            <h3>바이크앤모어 평택 정암로 매장에서 만나 보세요.</h3>
+            <p>경기도 평택시 정암로 51, 1층 (다산한의원 옆)</p>
+            <p>월~토 10:00~19:30 / 일·공휴일 10:30~19:00</p>
+            <a class="store-phone" href="tel:031-667-4130">031-667-4130</a>
+          </div>
+        </div>
+
+        <div class="store-info">
+          <dl class="store-rows">
+            <div class="store-row">
+              <dt>주소</dt>
+              <dd>경기도 평택시 정암로 51, 1층 (다산한의원 옆)<span class="sub">1호선 서정리역 1번 출구 도보 약 10분 · 매장 앞 골목 또는 인근 공영주차장 이용</span></dd>
+            </div>
+            <div class="store-row">
+              <dt>영업시간</dt>
+              <dd>월~토 10:00~19:30 / 일·공휴일 10:30~19:00</dd>
+            </div>
+            <div class="store-row">
+              <dt>휴무</dt>
+              <dd>정기휴무 없음 · 신정/구정/추석 휴무</dd>
+            </div>
+            <div class="store-row">
+              <dt>대표전화</dt>
+              <dd><a href="tel:031-667-4130">031-667-4130</a></dd>
+            </div>
+            <div class="store-row">
+              <dt>온라인 구매</dt>
+              <dd><a href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener noreferrer">네이버 스마트스토어</a><span class="sub">카드·네이버페이 안전결제</span></dd>
+            </div>
+            <div class="store-row">
+              <dt>소식</dt>
+              <dd><a href="https://blog.naver.com/ssance11" target="_blank" rel="noopener noreferrer">네이버 블로그</a> · <a href="https://www.instagram.com/bikeandmore_official/" target="_blank" rel="noopener noreferrer">인스타그램 @bikeandmore_official</a></dd>
+            </div>
+          </dl>
+
+          <div class="store-badges" aria-label="매장 안내 배지">
+            <span class="store-badge">트렉 공식 대리점</span>
+            <span class="store-badge">엠플로우 대리점</span>
+            <span class="store-badge">경기지역화폐 사용 가능</span>
+            <span class="store-badge">평택사랑상품권 사용 가능</span>
+          </div>
+
+          <div class="map-btns">
+            <a class="map-btn" href="https://place.map.kakao.com/662991327" target="_blank" rel="noopener noreferrer">카카오맵 보기</a>
+            <a class="map-btn" href="https://map.naver.com/p/entry/place/12770563" target="_blank" rel="noopener noreferrer">네이버 지도 보기</a>
+            <a class="map-btn" href="https://www.google.com/maps/place/?q=place_id:ChIJrT-W2TU5ezURvf1_LwnSHkY" target="_blank" rel="noopener noreferrer">구글 지도 보기</a>
+            <a class="map-btn map-kakao" href="https://pf.kakao.com/_ZhNxhG" target="_blank" rel="noopener noreferrer">카카오톡 채널 추가</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="store-services">
+        <div class="service">
+          <span class="num">01</span>
+          <h3>구매 상담</h3>
+          <p>전기MTB부터 접이식 전기자전거까지, 용도와 예산에 맞는 모델과 사이즈를 비교해 드립니다.</p>
+        </div>
+        <div class="service">
+          <span class="num">02</span>
+          <h3>정비 · 점검</h3>
+          <p>타던 자전거의 점검과 수리도 매장에서 받습니다. 상태 확인 후 필요한 작업만 안내합니다.</p>
+        </div>
+        <div class="service">
+          <span class="num">03</span>
+          <h3>용품 · 부품</h3>
+          <p>헬멧, 라이트, 타이어 등 라이딩 용품과 소모 부품을 함께 갖추고 있습니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <p class="eyebrow">FAQ</p>
+      <h2 class="sec-title">자주 묻는 질문</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>바이크앤모어는 어디에 있나요?</summary>
+          <div class="faq-answer">경기도 평택시 정암로 51, 1층 (다산한의원 옆)에 있습니다. 1호선 서정리역 1번 출구에서 도보 약 10분 거리이며, 매장 앞 골목 또는 인근 공영주차장을 이용할 수 있습니다.</div>
+        </details>
+        <details class="faq-item">
+          <summary>영업시간과 휴무일은 어떻게 되나요?</summary>
+          <div class="faq-answer">월~토 10:00~19:30, 일·공휴일 10:30~19:00에 영업합니다. 정기휴무는 없으며 신정·구정·추석에는 쉽니다.</div>
+        </details>
+        <details class="faq-item">
+          <summary>어떤 자전거와 브랜드를 취급하나요?</summary>
+          <div class="faq-answer">트렉(TREK) 공식 대리점·엠플로우(AMFLOW) 대리점으로, 트렉·엠플로우·티윙(TEEWING)·캐논데일·X-LAB·매디슨·캠프·부크·타이탄·이지베이션·모토벨로 등 로드·MTB·E-MTB·전기자전거·미니벨로와 정품 용·부품을 취급합니다.</div>
+        </details>
+        <details class="faq-item">
+          <summary>정비와 피팅도 가능한가요?</summary>
+          <div class="faq-answer">네. 자전거 판매뿐 아니라 정비, 점검, 피팅, 시승 상담을 제공합니다. 자세한 내용은 매장(031-667-4130)으로 문의해 주세요.</div>
+        </details>
+        <details class="faq-item">
+          <summary>온라인으로 구매할 수 있나요?</summary>
+          <div class="faq-answer">네. <a href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener noreferrer">네이버 스마트스토어</a>에서 카드·네이버페이로 안전하게 구매할 수 있습니다. 일부 특가·중고 모델은 매장 전화 문의로 안내해 드립니다.</div>
+        </details>
+        <details class="faq-item">
+          <summary>문의 전화번호는 무엇인가요?</summary>
+          <div class="faq-answer">대표 전화는 <a href="tel:031-667-4130">031-667-4130</a>입니다. 제품·가격·재고 문의를 환영합니다.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Channels ============ -->
+  <section class="channels" id="channels">
+    <div class="wrap">
+      <p class="eyebrow">Follow Us</p>
+      <h2 class="sec-title">바이크앤모어 공식 채널</h2>
+      <p class="channels-lead">새 상품 입고·출고 후기·정비 팁·시즌 소식을 모든 공식 채널에서 만나보세요.</p>
+      <div class="channel-grid">
+        <a class="channel-card" href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener noreferrer">
+          <span class="channel-top"><span class="channel-name">네이버 스마트스토어</span><span class="channel-arrow">↗</span></span>
+          <span class="channel-desc">온라인 구매 · 카드·네이버페이 안전결제</span>
+          <span class="channel-handle">smartstore.naver.com/bikeshop1</span>
+        </a>
+        <a class="channel-card" href="https://blog.naver.com/ssance11" target="_blank" rel="noopener noreferrer">
+          <span class="channel-top"><span class="channel-name">네이버 블로그</span><span class="channel-arrow">↗</span></span>
+          <span class="channel-desc">신차 입고 · 출고 후기 · 정비 꿀팁</span>
+          <span class="channel-handle">blog.naver.com/ssance11</span>
+        </a>
+        <a class="channel-card" href="https://band.us/@bikeandmore" target="_blank" rel="noopener noreferrer">
+          <span class="channel-top"><span class="channel-name">네이버 밴드</span><span class="channel-arrow">↗</span></span>
+          <span class="channel-desc">매장 소식 · 라이딩 소통</span>
+          <span class="channel-handle">band.us/@bikeandmore</span>
+        </a>
+        <a class="channel-card" href="https://bikeandmore.tistory.com/" target="_blank" rel="noopener noreferrer">
+          <span class="channel-top"><span class="channel-name">티스토리</span><span class="channel-arrow">↗</span></span>
+          <span class="channel-desc">자전거 이야기 · 매장 칼럼</span>
+          <span class="channel-handle">bikeandmore.tistory.com</span>
+        </a>
+        <a class="channel-card" href="https://pf.kakao.com/_ZhNxhG" target="_blank" rel="noopener noreferrer">
+          <span class="channel-top"><span class="channel-name">카카오톡 채널</span><span class="channel-arrow">↗</span></span>
+          <span class="channel-desc">실시간 상담 · 이벤트 소식</span>
+          <span class="channel-handle">pf.kakao.com/_ZhNxhG</span>
+        </a>
+        <a class="channel-card" href="https://www.instagram.com/bikeandmore_official/" target="_blank" rel="noopener noreferrer">
+          <span class="channel-top"><span class="channel-name">인스타그램</span><span class="channel-arrow">↗</span></span>
+          <span class="channel-desc">릴스 · 라이딩 사진</span>
+          <span class="channel-handle">@bikeandmore_official</span>
+        </a>
+        <a class="channel-card" href="https://bizprofile.daangn.com/biz_accounts/1814317" target="_blank" rel="noopener noreferrer">
+          <span class="channel-top"><span class="channel-name">당근 비즈프로필</span><span class="channel-arrow">↗</span></span>
+          <span class="channel-desc">동네 이웃 특가 · 매장 소식</span>
+          <span class="channel-handle">bizprofile.daangn.com/biz_accounts/1814317</span>
+        </a>
+        <a class="channel-card" href="https://www.facebook.com/profile.php?id=61597546873760" target="_blank" rel="noopener noreferrer">
+          <span class="channel-top"><span class="channel-name">페이스북</span><span class="channel-arrow">↗</span></span>
+          <span class="channel-desc">라이딩 영상 · 매장 소식</span>
+          <span class="channel-handle">facebook.com/bikeandmore</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
   <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <div class="sec-kicker">NAVER SMARTSTORE</div>
-        <h2 class="sec-title">바이크앤모어 추천 판매 상품</h2>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <strong>바이크앤모어 (BIKE &amp; MORE)</strong>
+        <p>경기도 평택시 정암로 51, 1층 (다산한의원 옆) · 대표전화 <a href="tel:031-667-4130">031-667-4130</a><br>
+        월~토 10:00~19:30 / 일·공휴일 10:30~19:00 · 정기휴무 없음 · 신정/구정/추석 휴무<br>
+        온라인 구매 및 결제는 네이버 스마트스토어(smartstore.naver.com/bikeshop1)를 통해 안전하게 진행됩니다.</p>
       </div>
-      <a class="sec-link" href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener">스마트스토어에서 모두 보기 →</a>
+      <nav class="footer-nav" aria-label="하단 카테고리 메뉴">
+        <a href="#products">전체</a>
+        <a href="#products">로드</a>
+        <a href="#products">MTB</a>
+        <a href="#products">E-MTB</a>
+        <a href="#products">미니벨로</a>
+        <a href="#products">전기자전거</a>
+        <a href="#products">부품/용품</a>
+        <a href="#products">중고/특가</a>
+        <a href="#trail">Trail Collection</a>
+        <a href="#visit">매장 안내</a>
+        <a href="#faq">FAQ</a>
+        <a href="#channels">공식 채널</a>
+      </nav>
     </div>
 
-    <div class="product-grid">
-      <!-- 에코드라이브 타이탄 400 (T-400) -->
-      <article class="p-card">
-        <div class="p-thumb">
-          <img src="img/ecotitan-titan400-1.jpg" alt="에코드라이브 타이탄 400 (T-400) 블랙 48V 13Ah 등받이 포함 16인치 전기자전거">
-        </div>
-        <div class="p-body">
-          <span class="p-tag">전기자전거 · 신상품</span>
-          <h3 class="p-title">에코드라이브 타이탄 400 (T-400)</h3>
-          <div class="p-price-row">
-            <div><span class="p-price">849,000원</span></div>
-            <div class="p-ship">블랙 · 정격 500W(최대 700W) · 48V 13Ah · 등받이 포함 · 16인치 · 택배 30,000원(제주·도서 배송불가) / 매장 수령<br>위치: 경기도 평택시 정암로 51 1층 (다산한의원 옆)</div>
-          </div>
-          <a class="p-buy" href="https://smartstore.naver.com/bikeshop1/products/13979268089" target="_blank" rel="noopener">스마트스토어에서 보기</a>
-          <a class="p-inq" href="tel:031-667-4130">📞 전화 문의 031-667-4130</a>
-        </div>
-      </article>
-
-      <!-- 이지베이션 BS슬릭(ST) -->
-      <article class="p-card">
-        <div class="p-thumb">
-          <img src="img/ezvation-bs-sleek-st-1.jpg" alt="이지베이션 BS슬릭(ST) 850W 48V 20Ah 브라운 안장 전기자전거">
-        </div>
-        <div class="p-body">
-          <span class="p-tag">전기자전거 · 신상품</span>
-          <h3 class="p-title">이지베이션 BS슬릭(ST)</h3>
-          <div class="p-price-row">
-            <div><span class="p-price">1,520,000원</span></div>
-            <div class="p-ship">정격 500W(최대 850W) · LG 48V 20Ah(소화팩) · 시마노 7단 · 유압 브레이크 · 매장 수령/배송 상담<br>위치: 경기도 평택시 정암로 51 1층 (다산한의원 옆)</div>
-          </div>
-          <a class="p-buy" href="https://smartstore.naver.com/bikeshop1/products/13975814160" target="_blank" rel="noopener">스마트스토어에서 보기</a>
-          <a class="p-inq" href="tel:031-667-4130">📞 전화 문의 031-667-4130</a>
-        </div>
-      </article>
-
-      <!-- 캐논데일 모테라 네오 카본 LT 2 (중고 · M) · 판매완료 -->
-      <article class="p-card is-sold">
-        <div class="p-thumb">
-          <img src="img/cannondale-moterra-lt2-m-1.jpg" alt="캐논데일 모테라 네오 카본 LT 2 (중고 · M) 카본 eMTB">
-          <span class="p-sold-badge">판매완료</span>
-        </div>
-        <div class="p-body">
-          <div class="p-tags">
-            <span class="p-tag p-tag-sold">판매완료</span>
-            <span class="p-tag">eMTB · 중고</span>
-          </div>
-          <h3 class="p-title">캐논데일 모테라 네오 카본 LT 2 (중고 · M)</h3>
-          <div class="p-price-row">
-            <div><span class="p-price">4,000,000원</span></div>
-            <div class="p-ship">주행거리 570km · 보쉬 퍼포먼스 라인 CX 750Wh · RockShox ZEB 170mm · 코일 샥 · 시마노 SLX 브레이크 · 장착품 포함 · 택배 시 착불 50,000원<br>위치: 경기도 평택시 정암로 51 1층 (다산한의원 옆)</div>
-          </div>
-          <span class="p-buy p-buy-sold" aria-disabled="true">판매완료</span>
-          <a class="p-inq" href="tel:010-3775-2849">📞 전화 문의 010-3775-2849</a>
-        </div>
-      </article>
-
-      <article class="p-card">
-        <div class="p-thumb">
-          <img src="img/camp-victor-z9-black-1.jpg" alt="캠프 빅터 Z9 (CAMP VICTOR Z9) 블랙 20인치 451 18단 접이식 미니벨로">
-        </div>
-        <div class="p-body">
-          <span class="p-tag">미니벨로 · 할인</span>
-          <h3 class="p-title">캠프 빅터 Z9 (CAMP VICTOR Z9) 20인치(451) 18단 접이식 미니벨로 (블랙)</h3>
-          <div class="p-price-row">
-            <div><span class="p-orig">580,000원</span><span class="p-price">550,000원</span></div>
-            <div class="p-ship">20인치(451) 18단 접이식 미니벨로 · 블랙(브라운 안장·탠월 타이어) · 알루미늄 프레임 · 시마노 SORA 뒷드레일러 · 유압 디스크 브레이크 · KC B401R069-21001A · 무료배송·매장 직접수령<br>위치: 경기도 평택시 정암로 51 1층 (다산한의원 옆)</div>
-          </div>
-          <a class="p-buy" href="https://smartstore.naver.com/bikeshop1/products/13971401933" target="_blank" rel="noopener">스마트스토어에서 보기</a>
-          <a class="p-inq" href="tel:031-667-4130">📞 전화 문의 031-667-4130</a>
-        </div>
-      </article>
-
-      <article class="p-card">
-        <div class="p-thumb">
-          <img src="img/trek-supercaliber-sl96-m-1.jpg" alt="트렉(TREK) 슈퍼캘리버 SL 9.6 M사이즈 카본 크로스컨트리 MTB">
-        </div>
-        <div class="p-body">
-          <span class="p-tag">MTB · 신상품</span>
-          <h3 class="p-title">트렉(TREK) 슈퍼캘리버 SL 9.6 (M사이즈) 카본 크로스컨트리 MTB</h3>
-          <div class="p-price-row">
-            <div><span class="p-price">4,700,000원</span></div>
-            <div class="p-ship">SL OCLV 카본 프레임 · 락샥 레콘 골드 RL 110mm · IsoStrut 리어 서스펜션 · 시마노 데오레/SLX 12단 · M사이즈 13.28kg · 무료배송·매장 직접수령<br>위치: 경기도 평택시 정암로 51 1층 (다산한의원 옆)</div>
-          </div>
-          <a class="p-buy" href="https://smartstore.naver.com/bikeshop1/products/13969040046" target="_blank" rel="noopener">스마트스토어에서 보기</a>
-          <a class="p-inq" href="tel:031-667-4130">📞 전화 문의 031-667-4130</a>
-        </div>
-      </article>
-
-      <article class="p-card">
-        <div class="p-thumb">
-          <img src="img/delta-10se-1.jpg" alt="매디슨바이크 델타 10SE Gen2 무광 블랙 20인치 451 접이식 미니벨로">
-        </div>
-        <div class="p-body">
-          <span class="p-tag">미니벨로 · 신상품</span>
-          <h3 class="p-title">매디슨바이크 델타 10SE Gen2 (무광 블랙 · 20인치 451 접이식 미니벨로)</h3>
-          <div class="p-price-row">
-            <div><span class="p-orig">790,000원</span><span class="p-price">690,000원</span></div>
-            <div class="p-ship">20인치 451 하이림 · 시마노 MT200 유압 디스크 · LTWOO 10단(11-42T) · 12.4kg · 폴딩 워킹 · 무료배송·매장 직접수령<br>위치: 경기도 평택시 정암로 51 1층 (다산한의원 옆)</div>
-          </div>
-          <a class="p-buy" href="https://smartstore.naver.com/bikeshop1/products/13966425624" target="_blank" rel="noopener">스마트스토어에서 보기</a>
-          <a class="p-inq" href="tel:031-667-4130">📞 전화 문의 031-667-4130</a>
-        </div>
-      </article>
-
-      <article class="p-card">
-        <div class="p-thumb">
-          <img src="img/titan-700-black-1.jpg" alt="타이탄 700 (ECO DRIVE-T700) 블랙 20인치 접이식 전기자전거">
-        </div>
-        <div class="p-body">
-          <span class="p-tag">전기자전거 · 신상품</span>
-          <h3 class="p-title">타이탄 700 (ECO DRIVE-T700 · T-700S · 블랙) 48V 21Ah 20인치 접이식 전기자전거</h3>
-          <div class="p-price-row">
-            <div><span class="p-price">1,149,000원</span></div>
-            <div class="p-ship">48V 21Ah 분리형 배터리 · 500W 모터 · PAS·스로틀 겸용 · 시마노 7단 · 20×2.35 광폭타이어 · 접이식 프레임 · 전륜 서스펜션 · LED 계기판 · KC B401R177-23001 · 무료배송·직접수령<br>위치: 경기도 평택시 정암로 51 1층 (다산한의원 옆)</div>
-          </div>
-          <a class="p-buy" href="https://smartstore.naver.com/bikeshop1/products/13963050849" target="_blank" rel="noopener">스마트스토어에서 보기</a>
-          <a class="p-inq" href="tel:031-667-4130">📞 전화 문의 031-667-4130</a>
-        </div>
-      </article>
-
-      <article class="p-card">
-        <div class="p-thumb">
-          <img src="img/xlab-ad7-black-m.jpg" alt="X-LAB AD7 블랙 (M) 카본 에어로 로드자전거">
-        </div>
-        <div class="p-body">
-          <span class="p-tag">로드자전거 · 신상품</span>
-          <h3 class="p-title">X-LAB AD7 (블랙 · M) 카본 에어로 로드자전거 105 Di2</h3>
-          <div class="p-price-row">
-            <div><span class="p-price">3,900,000원</span> <span style="font-size:12.5px; color:var(--muted);">(할인가 전화문의)</span></div>
-            <div class="p-ship">에어로 카본 프레임 · 시마노 105 Di2 전동 구동계 · Branta 파워미터 크랭크 · 일체형 카본 핸들바 · Branta C45 SL 카본 휠셋 · 약 8.2kg · M (170~178cm) · 무료 탁송·직접수령</div>
-          </div>
-          <a class="p-buy" href="https://smartstore.naver.com/bikeshop1/products/13959938181" target="_blank" rel="noopener">스마트스토어에서 보기</a>
-          <a class="p-inq" href="tel:031-667-4130">📞 전화 문의 031-667-4130</a>
-        </div>
-      </article>
-
-      <article class="p-card">
-        <div class="p-thumb">
-          <img src="img/trek-domane-sl6-gen4.jpg" alt="트렉 도마니 SL 6 Gen 4 카본 로드자전거">
-        </div>
-        <div class="p-body">
-          <span class="p-tag">로드자전거 · 신상품</span>
-          <h3 class="p-title">트렉 도마니 SL 6 Gen 4 (4세대) 카본 로드자전거 105 Di2</h3>
-          <div class="p-price-row">
-            <div><span class="p-price">2,990,000원</span></div>
-            <div class="p-ship">카본 105 Di2 · 사이즈 47 · 무료 탁송·직접수령</div>
-          </div>
-          <a class="p-buy" href="https://smartstore.naver.com/bikeshop1/products/13954629744" target="_blank" rel="noopener">스마트스토어에서 구매하기</a>
-        </div>
-      </article>
-
-      <article class="p-card">
-        <div class="p-thumb">
-          <img src="img/teewing-turbo-force-xt-1.jpg" alt="티윙 TURBO FORCE XT 전기 산악자전거 E-MTB">
-        </div>
-        <div class="p-body">
-          <span class="p-tag">e-MTB · 신상품</span>
-          <h3 class="p-title">티윙 TURBO FORCE XT 전기 산악자전거 E-MTB (사이즈 M / L)</h3>
-          <div class="p-price-row">
-            <div><span class="p-price">8,990,000원</span></div>
-            <div class="p-ship">할인가 전화문의 · M / L 사이즈 · 무료 탁송·직접수령</div>
-          </div>
-          <a class="p-buy" href="https://smartstore.naver.com/bikeshop1/products/13954507126" target="_blank" rel="noopener">스마트스토어에서 구매하기</a>
-        </div>
-      </article>
-
-      <article class="p-card">
-        <div class="p-thumb">
-          <img src="https://shop-phinf.pstatic.net/20260806_19/1785982258462WIswl_PNG/87926272238762746_1770048662.png?type=f750_750" alt="부크 VOOK ONE 2.0 초경량 입문용 로드자전거">
-        </div>
-        <div class="p-body">
-          <span class="p-tag">로드자전거</span>
-          <h3 class="p-title">부크 VOOK ONE 2.0 초경량 입문용 로드자전거 1x13단 (평택 바이크앤모어)</h3>
-          <div class="p-price-row">
-            <div><span class="p-orig">1,360,000원</span><span class="p-price">1,357,000원</span></div>
-            <div class="p-ship">스마트스토어 최대할인가 기준</div>
-          </div>
-          <a class="p-buy" href="https://smartstore.naver.com/bikeshop1/products/13702539421" target="_blank" rel="noopener">스마트스토어에서 구매하기</a>
-        </div>
-      </article>
-
-      <article class="p-card">
-        <div class="p-thumb">
-          <img src="https://shop-phinf.pstatic.net/20260827_101/1787807633326Oiylw_JPEG/37377845667612620_345957916.jpg?type=f750_750" alt="AMFLOW PX 카본 STANDARD E-바이크">
-        </div>
-        <div class="p-body">
-          <span class="p-tag">e-MTB · 중고특가</span>
-          <h3 class="p-title">[중고] AMFLOW PX 카본 STANDARD E-바이크 사이즈M (평택 바이크앤모어)</h3>
-          <div class="p-price-row">
-            <div><span class="p-orig">9,100,000원</span><span class="p-price">9,097,000원</span></div>
-            <div class="p-ship">스마트스토어 최대할인가 기준</div>
-          </div>
-          <a class="p-buy" href="https://smartstore.naver.com/bikeshop1/products/13700425791" target="_blank" rel="noopener">스마트스토어에서 구매하기</a>
-        </div>
-      </article>
-
-      <article class="p-card">
-        <div class="p-thumb">
-          <img src="https://shop-phinf.pstatic.net/20260709_231/17835740097258vWvd_PNG/104891346720763539_1902026387.PNG?type=f750_750" alt="트렉 라인 콤프 MTB 그립 세트">
-        </div>
-        <div class="p-body">
-          <span class="p-tag">용품 · 부품</span>
-          <h3 class="p-title">트렉 라인 콤프 MTB 그립 세트</h3>
-          <div class="p-price-row">
-            <div><span class="p-price">19,900원</span></div>
-            <div class="p-ship">배송비 5,000원</div>
-          </div>
-          <a class="p-buy" href="https://smartstore.naver.com/bikeshop1/products/13657274071" target="_blank" rel="noopener">스마트스토어에서 구매하기</a>
-        </div>
-      </article>
-
-      <article class="p-card">
-        <div class="p-thumb">
-          <img src="https://shop-phinf.pstatic.net/20230629_124/1688029708329jqt09_PNG/3516996566003017_1051835908.PNG?type=f750_750" alt="SIDI 그래블 MTB 슈즈">
-        </div>
-        <div class="p-body">
-          <span class="p-tag">라이딩 슈즈</span>
-          <h3 class="p-title">SIDI 그래블 (GRAVEL MTB)</h3>
-          <div class="p-price-row">
-            <div><span class="p-orig">168,000원</span><span class="p-price">165,000원</span></div>
-            <div class="p-ship">스마트스토어 최대할인가 기준</div>
-          </div>
-          <a class="p-buy" href="https://smartstore.naver.com/bikeshop1/products/8790300126" target="_blank" rel="noopener">스마트스토어에서 구매하기</a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="brands" class="brand-band">
-  <div class="wrap">
-    <div class="sec-kicker">3 GENERATIONS OF CYCLING</div>
-    <h2 class="sec-title">할아버지부터 3대째 이어온 자전거 전문성</h2>
-    <p style="color: var(--muted); max-width: 720px;">비전동 트렉 공식 대리점 ‘바이크샵’과 함께 평택 남북부에서 판매·정비·피팅·출고 사후관리까지 책임집니다. 온라인으로 보고 궁금한 모델은 매장에서 직접 시승해 보실 수 있습니다.</p>
-    <div class="brand-chips">
-      <div class="brand-box"><strong>TREK (트렉)</strong><span>공식 딜러 · MTB, 로드, 생활자전거, 정품 용부품</span></div>
-      <div class="brand-box"><strong>AMFLOW (엠플로우)</strong><span>DJI 아비녹스 탑재 차세대 카본 e-MTB</span></div>
-      <div class="brand-box"><strong>TEEWING (티윙)</strong><span>TURBO FORCE XT · 36V 800Wh / 29인치 풀서스펜션 e-MTB</span></div>
-      <div class="brand-box"><strong>타이탄 · 이지베이션</strong><span>전기자전거 및 자토바이 판매·정비</span></div>
-      <div class="brand-box"><strong>전문 정비 · 피팅</strong><span>조립, 변속·브레이크 세팅, 부품 교체</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="visit">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <div class="sec-kicker">VISIT US</div>
-        <h2 class="sec-title">매장 안내 및 오시는 길</h2>
-      </div>
-    </div>
-    <div class="info-grid">
-      <div class="info-card">
-        <h3>바이크앤모어 평택 본점</h3>
-        <div class="info-list">
-          <div><strong>주소</strong>경기도 평택시 정암로 51, 1층 (이충동)</div>
-          <div><strong>지하철</strong>1호선 서정리역 1번 출구 도보 약 10분</div>
-          <div><strong>주차</strong>매장 앞 골목 또는 인근 공영주차장 이용</div>
-          <div><strong>전화</strong>031-667-4130 / 010-3775-2849</div>
-        </div>
-        <div class="map-btns">
-          <a class="btn-sub" href="https://place.map.kakao.com/662991327" target="_blank" rel="noopener">카카오맵 보기</a>
-          <a class="btn-sub" href="https://blog.naver.com/ssance11" target="_blank" rel="noopener">네이버 블로그 보기</a>
-          <a class="btn-kakao" href="http://pf.kakao.com/_ZhNxhG/friend" target="_blank" rel="noopener">💛 카카오톡 채널 추가</a>
-          <a class="btn-ig" href="https://www.instagram.com/bikeandmore_official/" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>인스타그램 보기
-          </a>
-          <a class="btn-band" href="https://band.us/@bikeandmore" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 19.5c0-3.2 2.9-5.5 6.5-5.5s6.5 2.3 6.5 5.5"/><circle cx="17.5" cy="9" r="2.4"/><path d="M16 14.3c3 .2 5.5 2.1 5.5 5.2"/></svg>네이버 밴드 보기
-          </a>
-          <a class="btn-tistory" href="https://bikeandmore.tistory.com/" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 5.5h16v3.4h-6.1V20h-3.8V8.9H4z"/></svg>티스토리 블로그 보기
-          </a>
-        </div>
-      </div>
-      <div class="info-card">
-        <h3>영업시간 &amp; 온라인 주문</h3>
-        <div class="info-list">
-          <div><strong>평일·토</strong>10:00 ~ 19:30</div>
-          <div><strong>일·공휴일</strong>10:30 ~ 19:00</div>
-          <div><strong>휴무</strong>정기휴무 없음 · 신정/구정/추석 휴무</div>
-          <div><strong>결제·배송</strong>네이버 스마트스토어에서 카드·네이버페이 안전결제</div>
-        </div>
-        <div class="map-btns">
-          <a class="store-cta-sm" href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener">스마트스토어 바로가기 →</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="about-faq">   <div class="wrap">     <div class="sec-head">       <div>         <div class="sec-kicker">ABOUT &amp; FAQ</div>         <h2 class="sec-title">바이크앤모어 핵심 소개</h2>       </div>     </div>     <p style="line-height:1.8;">바이크앤모어(BIKE &amp; MORE)는 엠플로우(AMFLOW) 대리점으로, 경기도 평택시 정암로 51, 1층에 있는 자전거 전문 매장입니다. 엠플로우(AMFLOW), 트렉, 티윙(TEEWING), 타이탄, 이지베이션 등 산악자전거, 로드자전거, 전기자전거와 생활자전거, 용품을 판매하고 정비, 피팅, 시승 상담을 제공합니다. 영업시간은 월요일부터 토요일까지 오전 10시부터 오후 7시 30분까지, 일요일과 공휴일은 오전 10시 30분부터 오후 7시까지입니다. 정기휴무는 없으며 신정, 구정, 추석에는 쉽니다. 대표 전화는 031-667-4130, 제품·가격 문의는 010-3775-2849입니다.</p>     <h2 class="sec-title" style="margin:36px 0 18px;">자주 묻는 질문</h2>     <div style="display:grid;gap:16px;">       <div class="info-card"><h3>Q. 바이크앤모어는 어디에 있나요?</h3><p style="line-height:1.7;">A. 경기도 평택시 정암로 51, 1층에 있습니다. 1호선 서정리역 1번 출구에서 도보 약 10분 거리입니다.</p></div>       <div class="info-card"><h3>Q. 영업시간은 어떻게 되나요?</h3><p style="line-height:1.7;">A. 월요일부터 토요일까지 오전 10시부터 오후 7시 30분까지, 일요일과 공휴일은 오전 10시 30분부터 오후 7시까지 영업합니다. 정기휴무는 없으며 신정, 구정, 추석에는 쉽니다.</p></div>       <div class="info-card"><h3>Q. 어떤 자전거를 판매하나요?</h3><p style="line-height:1.7;">A. 엠플로우(AMFLOW) 대리점으로서 엠플로우를 비롯해 트렉, 티윙(TEEWING), 타이탄, 이지베이션 등 산악자전거, 로드자전거, 전기자전거와 생활자전거, 용품을 판매합니다.</p></div>       <div class="info-card"><h3>Q. 정비와 피팅도 가능한가요?</h3><p style="line-height:1.7;">A. 네. 자전거 판매뿐 아니라 정비, 피팅, 시승 상담을 제공합니다. 자세한 내용은 매장에 문의해 주세요.</p></div>       <div class="info-card"><h3>Q. 온라인으로 구매할 수 있나요?</h3><p style="line-height:1.7;">A. 네. 네이버 스마트스토어에서 구매할 수 있습니다. <a href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener">https://smartstore.naver.com/bikeshop1</a></p></div>       <div class="info-card"><h3>Q. 주차할 수 있나요?</h3><p style="line-height:1.7;">A. 매장 앞 골목 또는 인근 공영주차장을 이용할 수 있습니다.</p></div>       <div class="info-card"><h3>Q. 문의 전화번호는 무엇인가요?</h3><p style="line-height:1.7;">A. 대표 전화는 031-667-4130입니다. 제품과 가격 문의는 010-3775-2849로도 가능합니다.</p></div>     </div>   </div> </section>  <footer>
-  <div class="wrap">
-    <div><strong>바이크앤모어 (BIKE &amp; MORE)</strong> · 경기도 평택시 정암로 51, 1층 · 031-667-4130</div>
-    <div style="margin-top:6px;">온라인 구매 및 결제는 네이버 스마트스토어(smartstore.naver.com/bikeshop1)를 통해 안전하게 진행됩니다.</div>
+    <p class="footer-chips-title">공식 채널 바로가기</p>
     <div class="footer-sns">
-      <a href="https://www.instagram.com/bikeandmore_official/" class="ig" target="_blank" rel="noopener">인스타그램 @bikeandmore_official</a>
-      <a href="https://band.us/@bikeandmore" class="band" target="_blank" rel="noopener">네이버 밴드</a>
-      <a href="https://bikeandmore.tistory.com/" class="tistory" target="_blank" rel="noopener noreferrer">티스토리 블로그</a>
-      <a href="https://blog.naver.com/ssance11" target="_blank" rel="noopener">네이버 블로그</a>
-      <a href="https://place.map.kakao.com/662991327" target="_blank" rel="noopener">카카오맵</a>
-      <a href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener">네이버 스마트스토어</a>
+      <a href="https://smartstore.naver.com/bikeshop1" target="_blank" rel="noopener noreferrer">네이버 스마트스토어</a>
+      <a href="https://blog.naver.com/ssance11" target="_blank" rel="noopener noreferrer">네이버 블로그</a>
+      <a href="https://band.us/@bikeandmore" target="_blank" rel="noopener noreferrer">네이버 밴드</a>
+      <a href="https://bikeandmore.tistory.com/" target="_blank" rel="noopener noreferrer">티스토리</a>
+      <a href="https://pf.kakao.com/_ZhNxhG" target="_blank" rel="noopener noreferrer">카카오톡 채널</a>
+      <a href="https://www.instagram.com/bikeandmore_official/" target="_blank" rel="noopener noreferrer">인스타그램</a>
+      <a href="https://bizprofile.daangn.com/biz_accounts/1814317" target="_blank" rel="noopener noreferrer">당근 비즈프로필</a>
+      <a href="https://www.facebook.com/profile.php?id=61597546873760" target="_blank" rel="noopener noreferrer">페이스북</a>
+      <a href="https://place.map.kakao.com/662991327" target="_blank" rel="noopener noreferrer">카카오맵</a>
+    </div>
+
+    <div class="footer-legal">
+      <span>© 2027 BIKE &amp; MORE · 바이크앤모어. All rights reserved.</span>
+      <span>평택 트렉 공식 대리점 · 엠플로우 대리점 · 정품 용·부품 · 정비·피팅</span>
     </div>
   </div>
+  <div class="footer-wordmark" aria-hidden="true">BIKE &amp; MORE</div>
 </footer>
 
-<div class="reloc-backdrop" id="relocModal" role="dialog" aria-modal="true" aria-labelledby="relocTitle" hidden>
-  <div class="reloc-modal" role="document" tabindex="-1">
-    <div class="reloc-head">
-      <span class="reloc-kicker">STORE RELOCATION NOTICE</span>
-      <button type="button" class="reloc-x" data-reloc-close aria-label="팝업 닫기">×</button>
-      <h2 id="relocTitle">[매장 이전 안내] 바이크앤모어가 새 위치로 이전했습니다!</h2>
-    </div>
-    <div class="reloc-body">
-      <p class="reloc-lead">기존 <span class="reloc-old">경기도 평택시 정암로 58</span>에서 아래 주소로 이전하여 정상 영업 중입니다.</p>
-      <p class="reloc-note">(지도·카카오채널 일부에 옛 주소가 보일 수 있어 안내드립니다.)</p>
-      <div class="reloc-info">
-        <div class="reloc-row">
-          <span class="k">새 주소</span>
-          <span class="v">경기도 평택시 정암로 51, 1층 바이크앤모어 (다산한의원 옆)</span>
-        </div>
-        <div class="reloc-row">
-          <span class="k">영업시간</span>
-          <span class="v">월~토 10:00~19:30 / 일·공휴일 10:30~19:00<small>(정기휴무 없음 · 신정/구정/추석 휴무)</small></span>
-        </div>
-        <div class="reloc-row">
-          <span class="k">문의전화</span>
-          <span class="v">031-667-4130 / 010-3775-2849</span>
-        </div>
-      </div>
-      <div class="reloc-actions">
-        <a class="reloc-btn reloc-btn-map" href="https://place.map.kakao.com/662991327" target="_blank" rel="noopener">📍 카카오맵 보기</a>
-        <a class="reloc-btn reloc-btn-kakao" href="http://pf.kakao.com/_ZhNxhG/friend" target="_blank" rel="noopener">💛 카톡 채널 추가</a>
-      </div>
-      <button type="button" class="reloc-btn-close" data-reloc-close>닫기</button>
-      <div class="reloc-foot">
-        <button type="button" class="reloc-hide-today" id="relocHideToday">오늘 하루 보지 않기</button>
-      </div>
-    </div>
-  </div>
-</div>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BikeStore",
+  "name": "바이크앤모어",
+  "alternateName": "BIKE & MORE",
+  "url": "https://bike-and-more.github.io/",
+  "image": "https://bike-and-more.github.io/img/store.jpg",
+  "telephone": "+82-31-667-4130",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "정암로 51, 1층",
+    "addressLocality": "평택시",
+    "addressRegion": "경기도",
+    "addressCountry": "KR"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "10:00", "closes": "19:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:30", "closes": "19:00" }
+  ],
+  "sameAs": [
+    "https://smartstore.naver.com/bikeshop1",
+    "https://blog.naver.com/ssance11",
+    "https://band.us/@bikeandmore",
+    "https://bikeandmore.tistory.com/",
+    "https://pf.kakao.com/_ZhNxhG",
+    "https://www.instagram.com/bikeandmore_official/",
+    "https://bizprofile.daangn.com/biz_accounts/1814317",
+    "https://www.facebook.com/profile.php?id=61597546873760"
+  ]
+}
+</script>
 
 <script>
 (function () {
-  var KEY = 'bm_reloc_hide_date';
-  var backdrop = document.getElementById('relocModal');
-  if (!backdrop) return;
-  var modal = backdrop.querySelector('.reloc-modal');
-  var lastFocus = null;
+  /* ---------- Hero slider ---------- */
+  var hero = document.getElementById('hero');
+  if (hero) {
+    var slides = Array.prototype.slice.call(hero.querySelectorAll('.hero-slide'));
+    var dots = Array.prototype.slice.call(hero.querySelectorAll('.hero-dot'));
+    var pauseBtn = hero.querySelector('[data-hero-pause]');
+    var prevBtn = hero.querySelector('[data-hero-prev]');
+    var nextBtn = hero.querySelector('[data-hero-next]');
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var cur = 0, timer = null, playing = !reduce;
+    var DELAY = 5500;
 
-  function todayStr() {
-    var d = new Date();
-    var m = String(d.getMonth() + 1).padStart(2, '0');
-    var day = String(d.getDate()).padStart(2, '0');
-    return d.getFullYear() + '-' + m + '-' + day;
-  }
-  function hiddenToday() {
-    try { return localStorage.getItem(KEY) === todayStr(); } catch (e) { return false; }
-  }
-  function openModal() {
-    lastFocus = document.activeElement;
-    backdrop.hidden = false;
-    document.body.style.overflow = 'hidden';
-    var closeBtn = backdrop.querySelector('.reloc-modal');
-    if (closeBtn) closeBtn.focus({ preventScroll: true });
-  }
-  function closeModal() {
-    backdrop.hidden = true;
-    document.body.style.overflow = '';
-    if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+    function show(i) {
+      cur = (i + slides.length) % slides.length;
+      slides.forEach(function (s, k) {
+        var on = k === cur;
+        s.classList.toggle('is-active', on);
+        s.setAttribute('aria-hidden', on ? 'false' : 'true');
+      });
+      dots.forEach(function (d, k) {
+        var on = k === cur;
+        d.classList.toggle('is-active', on);
+        d.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+    }
+    function stopTimer() { if (timer) { clearInterval(timer); timer = null; } }
+    function startTimer() {
+      stopTimer();
+      if (!playing || reduce) return;
+      timer = setInterval(function () { show(cur + 1); }, DELAY);
+    }
+    function setPlaying(p) {
+      playing = p;
+      hero.classList.toggle('is-paused', !playing);
+      if (pauseBtn) {
+        pauseBtn.setAttribute('aria-label', playing ? '배너 자동재생 멈춤' : '배너 자동재생 시작');
+        pauseBtn.textContent = playing ? '❚❚' : '▶';
+      }
+      if (playing) startTimer(); else stopTimer();
+    }
+    if (prevBtn) prevBtn.addEventListener('click', function () { show(cur - 1); startTimer(); });
+    if (nextBtn) nextBtn.addEventListener('click', function () { show(cur + 1); startTimer(); });
+    if (pauseBtn) pauseBtn.addEventListener('click', function () { setPlaying(!playing); });
+    dots.forEach(function (d, k) {
+      d.addEventListener('click', function () { show(k); startTimer(); });
+    });
+    hero.addEventListener('mouseenter', stopTimer);
+    hero.addEventListener('mouseleave', function () { if (playing && !reduce) startTimer(); });
+    hero.addEventListener('focusin', stopTimer);
+    hero.addEventListener('focusout', function (e) {
+      if (!hero.contains(e.relatedTarget) && playing && !reduce) startTimer();
+    });
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) stopTimer(); else if (playing && !reduce) startTimer();
+    });
+    show(0);
+    setPlaying(playing);
   }
 
-  if (!hiddenToday()) openModal();
+  /* ---------- Mobile menu ---------- */
+  var menuBtn = document.querySelector('.menu-btn');
+  var mobileMenu = document.getElementById('mobileMenu');
+  function closeMenu() {
+    if (!mobileMenu || !menuBtn) return;
+    mobileMenu.classList.remove('is-open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.setAttribute('aria-label', '메뉴 열기');
+  }
+  if (menuBtn && mobileMenu) {
+    menuBtn.addEventListener('click', function () {
+      var open = mobileMenu.classList.toggle('is-open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuBtn.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+    });
+    mobileMenu.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest('a')) closeMenu();
+    });
+    window.addEventListener('resize', function () { if (window.innerWidth > 1080) closeMenu(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+  }
 
-  backdrop.addEventListener('click', function (e) {
-    if (e.target === backdrop) closeModal();
+  /* ---------- Product catalog ---------- */
+  var grid = document.getElementById('productGrid');
+  if (!grid) return;
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.p-card'));
+  var headerSearch = document.getElementById('headerSearch');
+  var productSearch = document.getElementById('productSearch');
+  var sortSelect = document.getElementById('sortSelect');
+  var countEl = document.getElementById('resultCount');
+  var noResult = document.getElementById('noResult');
+  var noResultTitle = document.getElementById('noResultTitle');
+  var noResultDesc = document.getElementById('noResultDesc');
+  var resetBtn = document.getElementById('resetFilter');
+  var catBtns = Array.prototype.slice.call(document.querySelectorAll('[data-cat-filter]'));
+  var brandBtns = Array.prototype.slice.call(document.querySelectorAll('[data-brand-filter]'));
+  var state = { cat: '전체', brand: '전체', query: '', sort: 'recommended' };
+
+  cards.forEach(function (c) {
+    var text = [c.dataset.name, c.dataset.brand, c.dataset.cat, c.dataset.keywords || '', c.textContent].join(' ');
+    c.dataset.searchText = text.toLowerCase();
+    c.dataset.searchCompact = c.dataset.searchText.replace(/\s+/g, '');
+    c.dataset.order = c.dataset.order || '999';
   });
-  var closeEls = backdrop.querySelectorAll('[data-reloc-close]');
-  for (var i = 0; i < closeEls.length; i++) {
-    closeEls[i].addEventListener('click', closeModal);
+
+  function scrollToProducts() {
+    var el = document.getElementById('products');
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
-  var hideToday = document.getElementById('relocHideToday');
-  if (hideToday) {
-    hideToday.addEventListener('click', function () {
-      try { localStorage.setItem(KEY, todayStr()); } catch (e) {}
-      closeModal();
+
+  function apply() {
+    var q = state.query.trim().toLowerCase();
+    var qCompact = q.replace(/\s+/g, '');
+    var visible = 0;
+
+    // sort all cards so hidden ones also keep a predictable order
+    var sorted = cards.slice().sort(function (a, b) {
+      if (state.sort === 'price-asc') return (+a.dataset.price - +b.dataset.price) || (+a.dataset.order - +b.dataset.order);
+      if (state.sort === 'price-desc') return (+b.dataset.price - +a.dataset.price) || (+a.dataset.order - +b.dataset.order);
+      if (state.sort === 'name') return a.dataset.name.localeCompare(b.dataset.name, 'ko') || (+a.dataset.order - +b.dataset.order);
+      return (+a.dataset.order - +b.dataset.order);
+    });
+    sorted.forEach(function (c) { grid.appendChild(c); });
+
+    cards.forEach(function (c) {
+      var cats = (c.dataset.cat || '').split(' ');
+      var okCat = state.cat === '전체' || cats.indexOf(state.cat) !== -1;
+      var okBrand = state.brand === '전체' || c.dataset.brand === state.brand;
+      var okQuery = !q || c.dataset.searchText.indexOf(q) !== -1 || c.dataset.searchCompact.indexOf(qCompact) !== -1;
+      var show = okCat && okBrand && okQuery;
+      c.hidden = !show;
+      if (show) visible++;
+    });
+
+    // active states
+    catBtns.forEach(function (b) {
+      var on = b.dataset.catFilter === state.cat;
+      b.classList.toggle('is-active', on);
+      if (b.hasAttribute('aria-pressed')) b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    brandBtns.forEach(function (b) {
+      var on = b.dataset.brandFilter === state.brand;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+
+    // count
+    var parts = [];
+    if (state.cat !== '전체') parts.push(state.cat);
+    if (state.brand !== '전체') parts.push(state.brand);
+    if (q) parts.push('“' + state.query.trim() + '”');
+    var prefix = parts.length ? parts.join(' · ') + ' · ' : '전체 ';
+    countEl.innerHTML = prefix + '<strong>' + visible + '</strong>개 모델';
+
+    // no result
+    if (visible === 0) {
+      noResult.hidden = false;
+      if (state.brand === '모토벨로' && state.cat === '전체' && !q) {
+        noResultTitle.textContent = '모토벨로 모델은 매장 재고·주문 문의';
+        noResultDesc.textContent = '현재 온라인 카탈로그에 등록된 모토벨로 모델이 없습니다. 매장 재고와 주문 가능 여부를 031-667-4130으로 확인해 주세요.';
+      } else {
+        noResultTitle.textContent = '조건에 맞는 모델이 없습니다';
+        noResultDesc.textContent = '다른 카테고리·브랜드로 찾아보시거나, 매장 재고·주문 문의 031-667-4130으로 확인해 주세요.';
+      }
+    } else {
+      noResult.hidden = true;
+    }
+  }
+
+  function syncInputs() {
+    if (headerSearch && headerSearch.value !== state.query) headerSearch.value = state.query;
+    if (productSearch && productSearch.value !== state.query) productSearch.value = state.query;
+  }
+
+  catBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      state.cat = btn.dataset.catFilter;
+      if (btn.hasAttribute('data-scroll-after')) {
+        state.brand = '전체';
+        state.query = '';
+        syncInputs();
+      }
+      apply();
+      if (btn.hasAttribute('data-scroll-after')) scrollToProducts();
+    });
+  });
+
+  brandBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      state.brand = btn.dataset.brandFilter;
+      if (btn.hasAttribute('data-scroll-after')) {
+        state.cat = '전체';
+        state.query = '';
+        syncInputs();
+      }
+      apply();
+      if (btn.hasAttribute('data-scroll-after')) scrollToProducts();
+    });
+  });
+
+  function onSearchInput(value) {
+    state.query = value;
+    syncInputs();
+    apply();
+  }
+  if (headerSearch) {
+    headerSearch.addEventListener('input', function () { onSearchInput(headerSearch.value); });
+    headerSearch.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        scrollToProducts();
+        headerSearch.blur();
+      }
     });
   }
-  document.addEventListener('keydown', function (e) {
-    if (backdrop.hidden) return;
-    if (e.key === 'Escape') { closeModal(); return; }
-    if (e.key === 'Tab') {
-      var focusable = modal.querySelectorAll('button, a[href]');
-      if (!focusable.length) return;
-      var first = focusable[0];
-      var last = focusable[focusable.length - 1];
-      if (!modal.contains(document.activeElement)) { e.preventDefault(); (e.shiftKey ? last : first).focus(); }
-      else if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
-      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
-    }
+  if (productSearch) {
+    productSearch.addEventListener('input', function () { onSearchInput(productSearch.value); });
+  }
+  if (sortSelect) {
+    sortSelect.addEventListener('change', function () { state.sort = sortSelect.value; apply(); });
+  }
+  if (resetBtn) {
+    resetBtn.addEventListener('click', function () {
+      state.cat = '전체';
+      state.brand = '전체';
+      state.query = '';
+      state.sort = 'recommended';
+      if (sortSelect) sortSelect.value = 'recommended';
+      syncInputs();
+      apply();
+    });
+  }
+
+  // Trail collection cards -> filter catalog by model keyword
+  Array.prototype.slice.call(document.querySelectorAll('[data-trail-search]')).forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      state.cat = '전체';
+      state.brand = '전체';
+      state.query = a.dataset.trailSearch;
+      state.sort = 'recommended';
+      if (sortSelect) sortSelect.value = 'recommended';
+      syncInputs();
+      apply();
+      scrollToProducts();
+    });
   });
+
+  apply();
 })();
 </script>
-
 </body>
 </html>
