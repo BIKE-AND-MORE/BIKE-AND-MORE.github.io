@@ -336,6 +336,32 @@
     font-weight: 700;
   }
   .p-inq:hover { border-color: var(--accent); color: var(--accent-dark); }
+  /* 판매완료 상품 */
+  .p-card.is-sold:hover { transform: none; box-shadow: none; }
+  .p-card.is-sold .p-thumb { position: relative; }
+  .p-card.is-sold .p-thumb img { filter: grayscale(0.6); opacity: 0.78; }
+  .p-sold-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #15181C;
+    color: #fff;
+    font-size: 13.5px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    padding: 6px 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+  }
+  .p-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .p-tag-sold { background: #15181C; color: #fff; }
+  .p-card.is-sold .p-price { color: var(--muted); }
+  .p-buy-sold, .p-buy-sold:hover {
+    background: #E3E0D6;
+    color: #5F6670;
+    cursor: default;
+    pointer-events: none;
+  }
 
   /* Brands & Story */
   .brand-band {
@@ -748,19 +774,23 @@
         </div>
       </article>
 
-      <!-- 캐논데일 모테라 네오 카본 LT 2 (중고 · M) -->
-      <article class="p-card">
+      <!-- 캐논데일 모테라 네오 카본 LT 2 (중고 · M) · 판매완료 -->
+      <article class="p-card is-sold">
         <div class="p-thumb">
           <img src="img/cannondale-moterra-lt2-m-1.jpg" alt="캐논데일 모테라 네오 카본 LT 2 (중고 · M) 카본 eMTB">
+          <span class="p-sold-badge">판매완료</span>
         </div>
         <div class="p-body">
-          <span class="p-tag">eMTB · 중고</span>
+          <div class="p-tags">
+            <span class="p-tag p-tag-sold">판매완료</span>
+            <span class="p-tag">eMTB · 중고</span>
+          </div>
           <h3 class="p-title">캐논데일 모테라 네오 카본 LT 2 (중고 · M)</h3>
           <div class="p-price-row">
             <div><span class="p-price">4,000,000원</span></div>
             <div class="p-ship">주행거리 570km · 보쉬 퍼포먼스 라인 CX 750Wh · RockShox ZEB 170mm · 코일 샥 · 시마노 SLX 브레이크 · 장착품 포함 · 택배 시 착불 50,000원<br>위치: 경기도 평택시 정암로 51 1층 (다산한의원 옆)</div>
           </div>
-          <a class="p-buy" href="https://smartstore.naver.com/bikeshop1/products/13975351516" target="_blank" rel="noopener">스마트스토어에서 보기</a>
+          <span class="p-buy p-buy-sold" aria-disabled="true">판매완료</span>
           <a class="p-inq" href="tel:010-3775-2849">📞 전화 문의 010-3775-2849</a>
         </div>
       </article>
